@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Hores · Control de nòmina",
+  "short_name": "Hores",
+  "description": "Registre personal d’hores extres i nòmines",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f7",
+  "theme_color": "#102b40",
+  "lang": "ca",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
