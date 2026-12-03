@@ -57,6 +57,67 @@ button.link{min-height:34px}.nav button{min-height:51px}.nav-icon{width:42px}.gu
   to { opacity: 1; transform: translateY(0); }
 }
 @keyframes launch-reveal { from { visibility: hidden; } to { visibility: visible; } }
+
+.zoom-picker {
+  position: relative; display: inline-grid; place-items: center; flex: none;
+  width: 42px; height: 42px; border: 1px solid #ffffff36; border-radius: 10px;
+  color: white; background: #ffffff15; vertical-align: middle;
+}
+.zoom-picker select {
+  position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0;
+  opacity: 0; cursor: pointer; font-size: 16px;
+}
+.zoom-picker:focus-within { outline: 3px solid #4ed9c6; outline-offset: 2px; }
+.storage .header-help { margin-left: 0; }
+.storage { flex-shrink: 0; }
+.modal-tools { display: flex; align-items: center; gap: 6px; flex: none; }
+.modal-tools .zoom-picker { background: #e0e8ec; color: var(--ink); border-color: #bed0d6; }
+@media (max-width: 380px) {
+  header .inside { gap: 4px; }
+  .brand { min-width: 0; }
+  .brand small { display: block; line-height: 1.2; }
+}
+@media screen {
+  html[data-enlarged] :is(#app,.modal) {
+    zoom: var(--view-scale);
+    container-type: inline-size;
+    overflow-wrap: anywhere;
+  }
+  html[data-enlarged] .modal {
+    max-height: calc(90dvh / var(--view-scale));
+  }
+  @media (max-width: 450px) {
+    html[data-enlarged] :is(#app,.modal) {
+      padding-inline: clamp(5px, calc(7vw / var(--view-scale) - 7px), 17px);
+    }
+  }
+  @container (max-width: 425px) {
+    .desktop-grid { grid-template-columns: minmax(0,1fr); }
+    .grid.four { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .chart { overflow-x: auto; }
+    .bar-col { min-width: 23px; }
+    .list-table { display: block; max-width: 100%; overflow-x: auto; }
+    .list-table td:not(:first-child) { white-space: nowrap; }
+    .cal-grid { overflow-x: auto; grid-template-columns: repeat(7,minmax(32px,1fr)); }
+  }
+  @container (max-width: 300px) {
+    .grid, .grid.four, .desktop-grid, .form-grid, .month-summary, .compare, .hero .split { grid-template-columns: minmax(0,1fr); }
+    .card { padding: 12px clamp(5px, calc(8cqi - 10px), 12px); }
+    input:not([type=checkbox]), select, textarea { padding-inline: 5px; }
+    .row, .section-title, .seg, .cal-legend, .help-welcome { flex-wrap: wrap; }
+    .actions > *, .quick-entry > * { flex: 1 1 100%; }
+    .quick-hours { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .pill, .line .val, .daybutton .right { white-space: normal; }
+    .daybutton { flex-wrap: wrap; }
+    .seg button { min-width: 55px; }
+    .period { display: grid; grid-template-columns: 1fr 1fr; }
+    .period input { grid-column: 1 / -1; grid-row: 1; }
+    .period .arrow { width: 100%; }
+    .hero .amount { font-size: 32px; }
+    .help-content, .help-topic summary { padding-inline: 8px; }
+  }
+}
+@media print { .zoom-picker { display: none; } }
 </style><script defer src="./web.js"></script></head><body>
 <div id="launch-screen" class="launch-screen" aria-hidden="true">
   <div class="launch-mark">
@@ -141,7 +202,47 @@ button.link{min-height:34px}.nav button{min-height:51px}.nav-icon{width:42px}.gu
   document.addEventListener('keydown', dismiss);
 })();
 </script>
-<header><div class="inside"><div class="brand"><div class="logo" id="logo"></div><div><h1>Hores<span style="color:#73d8cb">.</span></h1><small>CONTROL DE NÒMINA · V3.1 Web</small></div></div><div class="storage"><span class="dot" id="storage-dot"></span><span id="storage-label">Dades locals</span><button class="header-help" data-action="context" aria-label="Ajuda de la pantalla"><span id="header-help-icon"></span></button></div></div></header><main class="wrap" id="app"></main><nav class="nav"><div class="inner" id="nav"></div></nav><div id="overlay"></div><div id="toast" class="toast" hidden></div><script>
+<header><div class="inside"><div class="brand"><div class="logo" id="logo"></div><div><h1>Hores<span style="color:#73d8cb">.</span></h1><small>CONTROL DE NÒMINA · V3.1 Web</small></div></div><div class="storage"><span class="dot" id="storage-dot"></span><span id="storage-label">Dades locals</span><span id="zoom-slot"></span><button class="header-help" data-action="context" aria-label="Ajuda de la pantalla"><span id="header-help-icon"></span></button></div></div></header><main class="wrap" id="app"></main><nav class="nav"><div class="inner" id="nav"></div></nav><div id="overlay"></div><div id="toast" class="toast" hidden></div><script>
+
+const zoomLevels = [100, 125, 150, 175, 200];
+const zoomKey = 'hores.ui.zoom';
+let viewZoom = 100;
+try {
+  const savedZoom = Number(localStorage.getItem(zoomKey));
+  if (zoomLevels.includes(savedZoom)) viewZoom = savedZoom;
+} catch { /* The preference still works for the open session. */ }
+
+function zoomControl() {
+  const options = zoomLevels.map(level =>
+    `<option value="${level}" ${level === viewZoom ? 'selected' : ''}>${level} %${level === 100 ? ' · Mida normal' : ''}</option>`
+  ).join('');
+  return `<label class="zoom-picker" title="Ampliació de la pantalla">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <circle cx="10" cy="10" r="6.6"/><path d="m15 15 5.2 5.2M7.4 10h5.2M10 7.4v5.2"/>
+    </svg>
+    <select aria-label="Ampliació de la pantalla" data-view-zoom>${options}</select>
+  </label>`;
+}
+
+function applyViewZoom() {
+  document.documentElement.style.setProperty('--view-scale', String(viewZoom / 100));
+  document.documentElement.toggleAttribute('data-enlarged', viewZoom > 100);
+  for (const control of document.querySelectorAll('[data-view-zoom]')) {
+    control.value = String(viewZoom);
+  }
+}
+
+document.getElementById('zoom-slot').innerHTML = zoomControl();
+applyViewZoom();
+document.addEventListener('change', event => {
+  if (!event.target.matches('[data-view-zoom]')) return;
+  const level = Number(event.target.value);
+  if (!zoomLevels.includes(level)) return;
+  viewZoom = level;
+  applyViewZoom();
+  try { localStorage.setItem(zoomKey, String(level)); } catch { /* Session only. */ }
+});
+
 const SEED={"version": 1, "cutoff": 10, "tolerance": 0.01, "rates": [{"date": "2025-12-01", "values": [15.0, 18.0, 22.0, 30.0, 60.0, 45.0, 90.0], "note": "Tarifes d’exemple V1"}], "holidays": [{"date": "2025-12-25", "name": "Nadal", "scope": "Estatal"}, {"date": "2025-12-26", "name": "Sant Esteve", "scope": "Catalunya"}, {"date": "2026-01-01", "name": "Cap d'Any", "scope": "Estatal"}, {"date": "2026-01-06", "name": "Reis", "scope": "Estatal"}, {"date": "2026-04-03", "name": "Divendres Sant", "scope": "Estatal"}, {"date": "2026-04-06", "name": "Dilluns de Pasqua", "scope": "Catalunya"}, {"date": "2026-05-01", "name": "Festa del Treball", "scope": "Estatal"}, {"date": "2026-06-24", "name": "Sant Joan", "scope": "Catalunya"}, {"date": "2026-08-15", "name": "Assumpció de la Mare de Déu", "scope": "Estatal"}, {"date": "2026-09-11", "name": "Diada Nacional de Catalunya", "scope": "Catalunya"}, {"date": "2026-10-12", "name": "Festa Nacional d'Espanya", "scope": "Estatal"}, {"date": "2026-12-08", "name": "Immaculada Concepció", "scope": "Estatal"}, {"date": "2026-12-25", "name": "Nadal", "scope": "Estatal"}, {"date": "2026-12-26", "name": "Sant Esteve", "scope": "Catalunya"}, {"date": "2027-01-01", "name": "Cap d'Any", "scope": "Estatal"}, {"date": "2027-01-06", "name": "Reis", "scope": "Estatal"}, {"date": "2027-03-26", "name": "Divendres Sant", "scope": "Estatal"}, {"date": "2027-03-29", "name": "Dilluns de Pasqua", "scope": "Catalunya"}, {"date": "2027-05-01", "name": "Festa del Treball", "scope": "Estatal"}, {"date": "2027-06-24", "name": "Sant Joan", "scope": "Catalunya"}, {"date": "2027-09-11", "name": "Diada Nacional de Catalunya", "scope": "Catalunya"}, {"date": "2027-10-12", "name": "Festa Nacional d'Espanya", "scope": "Estatal"}, {"date": "2027-11-01", "name": "Tots Sants", "scope": "Estatal"}, {"date": "2027-12-06", "name": "Dia de la Constitució", "scope": "Estatal"}, {"date": "2027-12-08", "name": "Immaculada Concepció", "scope": "Estatal"}, {"date": "2027-12-25", "name": "Nadal", "scope": "Estatal"}], "entries": {}, "payrolls": {}};
 const Native=window.HoresAndroid||null;const isAndroid=!!Native;const KEY='hores.nomina.pwa.v1';const clone=o=>JSON.parse(JSON.stringify(o));const months=['Gener','Febrer','Març','Abril','Maig','Juny','Juliol','Agost','Setembre','Octubre','Novembre','Desembre'];const short=['Gen','Feb','Mar','Abr','Mai','Jun','Jul','Ago','Set','Oct','Nov','Des'];const labels=['Hores laborables','Hores de dissabte','Hores festives','Nit laborable nacional','Nit laborable internacional','Nit festiva nacional','Nit festiva internacional'];const tariffLabels=['Laborable · €/h','Dissabte · €/h','Festiu · €/h','Nit lab. nacional · €','Nit lab. internacional · €','Nit fest. nacional · €','Nit fest. internacional · €'];const days=['Dg','Dl','Dt','Dc','Dj','Dv','Ds'];const dayNames=['Diumenge','Dilluns','Dimarts','Dimecres','Dijous','Divendres','Dissabte'];const types=['Laborable','Dissabte','Festiu'];const nights=['Nacional','Internacional'];const statuses=['Pendent','Tancada','Cobrada','Amb discrepàncies'];
 const paths={help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8c-1.1.9-1.7 1.4-1.7 2.9M12 17h.01"/>',search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',home:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 5h2m4 0h2"/>',receipt:'<path d="M5 3l3 2 4-2 4 2 3-2v18l-3-2-4 2-4-2-3 2zM9 10h6m-6 4h6"/>',chart:'<path d="M3 3v18h18M8 16v-5m5 5V6m5 10v-8"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="7"/>',moon:'<path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11z"/>',plus:'<path d="M12 5v14M5 12h14"/>',check:'<path d="m5 12 4 4 10-10"/>',euro:'<path d="M19 6a7 7 0 1 0 0 12M4 10h11M4 14h10"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',chevron:'<path d="m9 6 6 6-6 6"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>'};const icon=(n,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[n]||paths.list}</svg>`;document.getElementById('logo').innerHTML=icon('clock',25);document.getElementById('header-help-icon').innerHTML=icon('help',22);
@@ -189,7 +290,7 @@ function openHelp(id){if(!canLeave()||!closeModal())return;page='help';helpFocus
 function canLeave(){if(payDirty||configDirty){if(!confirm('Hi ha canvis sense desar. Vols sortir i descartar-los?'))return false;payDirty=false;configDirty=false}return true}
 
 function render(){document.getElementById('app').innerHTML=({home,register,payroll,stats,settings,help}[page]||home)();document.getElementById('nav').innerHTML=[['home','home','Inici'],['register','calendar','Registre'],['payroll','receipt','Nòmina'],['stats','chart','Estadíst.'],['settings','settings','Config.'],['help','help','Ajuda']].map(([p,i,l])=>`<button data-action="goto" data-page="${p}" class="${page===p?'active':''}" ${page===p?'aria-current="page"':''}><span class="nav-icon">${icon(i)}</span>${l}</button>`).join('');if(page==='help'){const hs=document.getElementById('help-search');hs.addEventListener('input',()=>{helpQuery=hs.value;filterHelp()});filterHelp();['demo-h','demo-m','demo-rate','demo-night'].forEach(id=>document.getElementById(id).addEventListener('input',updateDemo));updateDemo()}const mf=document.getElementById('month');if(mf)mf.addEventListener('change',()=>{if(validMonth(mf.value)&&mf.checkValidity()){if(!canLeave()){mf.value=month;return}month=mf.value;statsYear=Number(month.slice(0,4));render()}});const sy=document.getElementById('stats-year');if(sy)sy.addEventListener('change',()=>{if(sy.checkValidity()&&Number.isInteger(Number(sy.value))){statsYear=Number(sy.value);render()}});const pay=document.getElementById('pay-form');if(pay){pay.addEventListener('input',()=>{payDirty=true;const v=readPayment();const c=v.filter(x=>x!==null).length;document.getElementById('pay-preview').textContent=`${c}/7 imports introduïts. ${c===7?'Total: '+money(round(v.reduce((a,b)=>a+b,0))):'Pendent de completar.'}`});pay.addEventListener('submit',e=>{e.preventDefault();db.payrolls[month]={status:document.getElementById('pay-status').value,paid:readPayment()};payDirty=false;persist();render();toast(storeError?'Comprovació en memòria; exporta una còpia.':'Comprovació desada')})}const cfg=document.getElementById('config-form');if(cfg)cfg.addEventListener('input',()=>configDirty=true);if(cfg)cfg.addEventListener('submit',e=>{e.preventDefault();const cut=Number(document.getElementById('cutoff').value);if(cut!==db.cutoff&&!confirm('Canviar el tancament reassignarà totes les dates als períodes i pot afectar nòmines ja revisades. Continuar?'))return;db.cutoff=cut;db.tolerance=Number(document.getElementById('tolerance').value);configDirty=false;persist();render();toast(storeError?'Configuració en memòria; exporta una còpia.':'Configuració desada')});const restore=document.getElementById('restore-file');if(restore)restore.addEventListener('change',async()=>{try{const f=restore.files[0];if(!f)return;const data=validate(JSON.parse(await f.text()));if(!confirm('La còpia substituirà totes les dades actuals. Continuar?'))return;db=data;loadBlocked=false;month=payrollMonth(today(),db.cutoff);statsYear=Number(month.slice(0,4));persist();render();toast(storeError?'Còpia carregada en memòria; no s’ha pogut desar.':'Còpia restaurada')}catch(e){toast('No s’ha pogut restaurar: '+e.message)}restore.value=''})}
-function readPayment(){return labels.map((_,i)=>{const val=document.getElementById('paid'+i).value;return val===''?null:Number(val)})}function goto(p){if(!canLeave())return;if(p==='help'){helpFocus='';helpQuery=''}page=p;if(p==='stats')statsYear=Number(month.slice(0,4));render();window.scrollTo({top:0,behavior:'instant'})}function modal(title,sub,content){modalDirty=false;document.getElementById('overlay').innerHTML=`<div class="modal-back" id="modal-back"><section class="modal" role="dialog" aria-modal="true" aria-label="${esc(title)}"><div class="row spread" style="margin-bottom:8px"><div><div class="eyebrow">Control de nòmina</div><h2 style="font-size:22px">${esc(title)}</h2></div><button class="close" data-action="close" aria-label="Tancar">×</button></div><p class="muted" style="margin-top:0">${esc(sub)}</p>${content}</section></div>`;document.body.style.overflow='hidden'}function closeModal(force=false){if(modalDirty&&!force&&!confirm('Hi ha canvis sense desar. Vols descartar-los?'))return false;modalDirty=false;document.getElementById('overlay').innerHTML='';document.body.style.overflow='';return true}
+function readPayment(){return labels.map((_,i)=>{const val=document.getElementById('paid'+i).value;return val===''?null:Number(val)})}function goto(p){if(!canLeave())return;if(p==='help'){helpFocus='';helpQuery=''}page=p;if(p==='stats')statsYear=Number(month.slice(0,4));render();window.scrollTo({top:0,behavior:'instant'})}function modal(title,sub,content){modalDirty=false;document.getElementById('overlay').innerHTML=`<div class="modal-back" id="modal-back"><section class="modal" role="dialog" aria-modal="true" aria-label="${esc(title)}"><div class="row spread" style="margin-bottom:8px"><div><div class="eyebrow">Control de nòmina</div><h2 style="font-size:22px">${esc(title)}</h2></div><div class="modal-tools">${zoomControl()}<button class="close" data-action="close" aria-label="Tancar">×</button></div></div><p class="muted" style="margin-top:0">${esc(sub)}</p>${content}</section></div>`;document.body.style.overflow='hidden'}function closeModal(force=false){if(modalDirty&&!force&&!confirm('Hi ha canvis sense desar. Vols descartar-los?'))return false;modalDirty=false;document.getElementById('overlay').innerHTML='';document.body.style.overflow='';return true}
 function field(id,label,value='',attrs=''){return `<div class="field"><label for="${id}">${label}</label><input id="${id}" value="${esc(value)}" ${attrs}></div>`}function opts(vals,sel){return vals.map(([v,l])=>`<option value="${esc(v)}" ${v===sel?'selected':''}>${esc(l)}</option>`).join('')}
 function editEntry(date,allowDate=false){const e=db.entries[date]||{hours:0,night:'',type:'',client:'',machine:'',country:'',notes:''};modal('Registre diari',`Imputació automàtica del dia ${db.cutoff+1} al ${db.cutoff}.`,`<form id="entry-form"><div class="card"><div class="form-grid">${field('entry-date','Data',date,`type="date" required min="1900-01-01" max="9998-12-31" ${allowDate?'':'readonly'}`)}<div class="field"><label for="entry-type">Tipus de dia</label><select id="entry-type">${opts([['','Automàtic'],...types.map(t=>[t,t])],e.type)}</select></div><div class="field span"><div id="entry-auto" class="notice" style="margin:0"></div></div>${field('entry-hours','Hores extres (decimals)',e.hours||'',`type="number" min="0" max="24" step="0.01" inputmode="decimal" placeholder="0,00"`)}<div class="field"><label for="entry-night">Pernoctació</label><select id="entry-night">${opts([['','Cap'],...nights.map(n=>[n,n])],e.night)}</select></div></div><div class="duration-text" id="entry-duration"></div><div class="quick-hours"><button type="button" data-action="add-hours" data-minutes="15">+15 min</button><button type="button" data-action="add-hours" data-minutes="30">+30 min</button><button type="button" data-action="add-hours" data-minutes="60">+1 h</button><button type="button" data-action="clear-hours">Posar 0</button></div><div class="muted">1,5 h = 1 h 30 min · una nit per dia</div><details class="entry-section"><summary style="font-size:12px;margin-top:12px;color:var(--teal)">Necessites ajuda amb les hores?</summary><div class="muted">Escriu les hores en decimal o utilitza els botons de minuts. 15 min = 0,25 h; 30 min = 0,50 h; 45 min = 0,75 h. El tipus de dia i la nòmina es calculen automàticament. Pots canviar el tipus si cal.</div></details></div><div class="card"><details class="entry-section" ${e.client||e.machine||e.country||e.notes?'open':''}><summary>Projecte i desplaçament <span class="muted">· opcional</span></summary><button class="secondary full small-action" style="margin-bottom:12px" type="button" data-action="copy-project">Recuperar dades del projecte anterior</button>${field('entry-client','Client',e.client,'placeholder="Nom del client" maxlength="120"')}${field('entry-machine','Màquina / projecte',e.machine,'placeholder="Referència de màquina" maxlength="120"')}${field('entry-country','País',e.country,'placeholder="País del desplaçament" maxlength="120"')}<div class="field"><label for="entry-notes">Observacions</label><textarea id="entry-notes" placeholder="Motiu de les hores extres..." maxlength="1000">${esc(e.notes)}</textarea></div></details></div><div id="entry-preview" class="entry-preview"></div><div class="actions"><button class="primary" type="submit">${icon('check',19)} Desar registre</button>${db.entries[date]?`<button type="button" class="danger" data-action="delete-entry" data-date="${date}">Eliminar</button>`:''}</div></form>`);const form=document.getElementById('entry-form');const read=()=>({type:document.getElementById('entry-type').value,hours:Number(document.getElementById('entry-hours').value)||0,night:document.getElementById('entry-night').value,client:document.getElementById('entry-client').value.trim(),machine:document.getElementById('entry-machine').value.trim(),country:document.getElementById('entry-country').value.trim(),notes:document.getElementById('entry-notes').value.trim()});const update=()=>{const d=document.getElementById('entry-date').value;if(!validDate(d))return;const v=read(),mins=Math.round(v.hours*60);document.getElementById('entry-duration').textContent=`Durada: ${Math.floor(mins/60)} h ${mins%60} min (aprox.)`;const c=calc(d,v);document.getElementById('entry-auto').textContent=`${c.type} · Nòmina de ${monthName(payrollMonth(d,db.cutoff))}`;document.getElementById('entry-preview').innerHTML=`<div class="row spread"><div><div class="muted">Import previst del dia</div><div class="amount">${money(c.total)}</div></div><div style="text-align:right;font-size:12px;color:#4a736d">${money(c.rate)} / h<br>Hores: ${money(c.a)}<br>Nit: ${money(c.b)}</div></div>${c.total===null?'<div class="note">No hi ha cap tarifa vigent per a aquesta data.</div>':c.example?'<div class="muted">Tarifa d’exemple</div>':''}`};form.addEventListener('input',ev=>{if(ev.target.id!=='entry-date')modalDirty=true;update()});form.addEventListener('change',ev=>{if(ev.target.id==='entry-date'){const d=ev.target.value;if(validDate(d)&&d!==date){if(modalDirty&&!confirm('Canviar de data carregarà el registre del dia seleccionat i descartarà els canvis actuals. Continuar?')){ev.target.value=date;update();return}editEntry(d,true);return}}else modalDirty=true;update()});form.addEventListener('submit',ev=>{ev.preventDefault();const d=document.getElementById('entry-date').value;const value=read();if(!validDate(d)||value.hours<0||value.hours>24)return;db.entries[d]=value;month=payrollMonth(d,db.cutoff);statsYear=Number(month.slice(0,4));persist();closeModal(true);render();toast(storeError?'Registre en memòria. Exporta una còpia.':'Registre desat')});update()}
 function rateEditor(date){const old=date?db.rates.find(r=>r.date===date):null;const r=old||rateFor(today())||{values:Array(7).fill(0),note:''};modal(old?'Editar tarifa':'Nova tarifa','Les dates d’efecte preserven les tarifes antigues.',`<form id="rate-form"><div class="card">${field('rate-date','Vigent des de',old?.date||today(),'type="date" required min="1900-01-01" max="9998-12-31" '+(old?'readonly':''))}<div class="form-grid">${tariffLabels.map((l,i)=>field('r'+i,l,r.values[i],'type="number" min="0" step="0.01" inputmode="decimal" required')).join('')}</div>${field('rate-note','Notes',old?.note||'','placeholder="Conveni / nova tarifa" maxlength="250"')}</div><div class="note">Editar una tarifa existent recalcula els imports històrics afectats. Si només han canviat els preus a partir d'una data, afegeix-ne una de nova.</div><div class="actions"><button class="primary" type="submit">Desar tarifa</button>${old&&db.rates.length>1?`<button class="danger" type="button" data-action="delete-rate" data-date="${date}">Eliminar</button>`:''}</div></form>`);document.getElementById('rate-form').addEventListener('input',()=>modalDirty=true);document.getElementById('rate-form').addEventListener('submit',e=>{e.preventDefault();const d=document.getElementById('rate-date').value;if(!validDate(d))return;if(!old&&db.rates.some(x=>x.date===d)){toast('Ja hi ha una tarifa en aquesta data. Edita-la.');return}if(old&&!confirm('Modificar aquesta tarifa recalcularà l’històric afectat. Continuar?'))return;const value={date:d,values:tariffLabels.map((_,i)=>Number(document.getElementById('r'+i).value)),note:document.getElementById('rate-note').value.trim()};db.rates=db.rates.filter(x=>x.date!==d).concat(value);persist();closeModal(true);render();toast('Tarifa desada')})}

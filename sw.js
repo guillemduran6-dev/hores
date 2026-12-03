@@ -1,5 +1,5 @@
 const PREFIX='hores-web:'+self.registration.scope+':';
-const CACHE=PREFIX+'v3.1-dial-4';
+const CACHE=PREFIX+'v3.1-zoom-5';
 const ASSETS=['./','./index.html','./web.js','./manifest.webmanifest','./icon-192.png?v=2','./icon-512.png?v=2','./icon-maskable-512.png'];
 self.addEventListener('install', e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener('activate', e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
