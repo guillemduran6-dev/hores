@@ -1,0 +1,11 @@
+services:
+  - type: web
+    runtime: static
+    name: hores-pro
+    rootDir: v4-proves
+    buildCommand: echo 'Hores Pro is ready'
+    staticPublishPath: .
+    autoDeployTrigger: off
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
