@@ -1,0 +1,1009 @@
+<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#39247F"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="description" content="Control personal d'hores extres i complements de nòmina"><title>Hores Pro · Control laboral i nòmina</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20192%20192%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2235%22%20fill%3D%22%235137A8%22%2F%3E%3Ccircle%20cx%3D%2283%22%20cy%3D%2282%22%20r%3D%2237%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20d%3D%22M83%2058v24l16%2010%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M92%20121h12v25H92zM111%20108h12v38h-12zM130%2094h12v52h-12z%22%20fill%3D%22%23FFD175%22%20stroke%3D%22%235137A8%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"><meta name="apple-mobile-web-app-title" content="Hores Pro"><style>
+:root{--ink:#112b40;--muted:#647587;--teal:#087f77;--tealDark:#09635e;--bg:#f1f5f7;--line:#dce5eb;--white:#fff;--amber:#9a640b;--red:#b83838;--shadow:0 6px 24px #102b4009}*{box-sizing:border-box}html{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:15px;scroll-behavior:smooth}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #26b7a5;outline-offset:2px}button:disabled{opacity:.5;cursor:default}header{background:#102b40;color:white;padding:calc(18px + env(safe-area-inset-top)) 20px 19px;position:sticky;top:0;z-index:5;box-shadow:0 4px 20px #102b4017}header .inside{max-width:760px;margin:auto;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:12px;align-items:center}.logo{height:39px;width:39px;border-radius:12px;background:#1a837d;display:grid;place-items:center}.brand h1{font-size:20px;letter-spacing:-.7px;margin:0;font-weight:750}.brand small{font-size:11px;color:#b8cbd7;letter-spacing:.3px}.storage{display:flex;gap:6px;align-items:center;font-size:11px;color:#ccdedf}.dot{width:7px;height:7px;background:#58d4bd;border-radius:100%}.wrap{max-width:760px;margin:auto;padding:20px 16px calc(105px + env(safe-area-inset-bottom))}h2{font-size:24px;letter-spacing:-.7px;margin:0 0 5px}h3{font-size:16px;margin:0 0 12px}p{line-height:1.55}small,.muted{color:var(--muted);font-size:12px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:1.6px;color:var(--teal);text-transform:uppercase;margin-bottom:8px}.section-title{display:flex;justify-content:space-between;align-items:center;margin:25px 0 11px}.section-title h3{margin:0}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:var(--shadow);margin-bottom:12px}.hero{background:linear-gradient(135deg,#102b40,#155c65);color:#fff;padding:22px;border:none;border-radius:20px;box-shadow:0 10px 24px #113d4522}.hero .muted,.hero small{color:#c3d9dd}.hero .eyebrow{color:#a7e8d9}.hero .amount{font-size:39px;font-weight:770;letter-spacing:-1.6px;margin:12px 0 3px;font-variant-numeric:tabular-nums}.hero .split{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ffffff2c;padding-top:16px;margin-top:18px;gap:14px}.hero .split b{display:block;font-size:21px;margin-top:4px}.period{display:flex;align-items:center;gap:8px;margin:17px 0 13px}.period input[type=month]{flex:1;min-width:0;text-align:center;border-radius:12px;padding:12px 5px;font-weight:700}.arrow{width:42px;height:44px;background:white;color:var(--ink);border:1px solid var(--line);border-radius:12px;font-size:23px;display:grid;place-items:center}.primary,.secondary,.danger,.ghost{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border-radius:12px;font-weight:700;padding:11px 15px;border:1px solid transparent;text-decoration:none}.primary{background:var(--teal);color:white}.primary:active{background:var(--tealDark)}.secondary{background:white;color:var(--teal);border-color:#b9d9d4}.ghost{color:var(--muted);background:#eff4f6}.danger{color:var(--red);background:#fff0ee;border-color:#f1d0cd}.full{width:100%}.actions{display:flex;gap:9px;flex-wrap:wrap}.actions>*{flex:1}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid .card{margin:0}.kpi .val{font-weight:770;font-size:22px;letter-spacing:-.5px;margin:8px 0 0;font-variant-numeric:tabular-nums}.kpi .label{font-size:12px;color:var(--muted)}.mini-icon{height:34px;width:34px;display:grid;place-items:center;background:#e8f4f1;border-radius:10px;color:var(--teal);margin-bottom:9px}.note{font-size:12px;color:#7a5413;line-height:1.5;background:#fff7e6;border:1px solid #f1dfb8;padding:11px 13px;border-radius:12px;margin:12px 0}.notice{font-size:12px;line-height:1.5;color:#426475;background:#e7f2f5;border:1px solid #cce3ea;padding:11px 13px;border-radius:12px;margin:12px 0}.pill{display:inline-flex;padding:5px 9px;border-radius:20px;background:#e7efef;color:#536879;font-size:11px;font-weight:750;white-space:nowrap}.pill.ok{background:#e2f4ec;color:#126743}.pill.bad{background:#ffe9e7;color:#9e3434}.pill.warn{background:#fff0ce;color:#8d600e}.row{display:flex;align-items:center;gap:10px}.spread{justify-content:space-between}.flex{flex:1;min-width:0}.line{border-bottom:1px solid #e8eef1;padding:13px 0}.line:last-child{border-bottom:0;padding-bottom:0}.line:first-child{padding-top:0}.line b{font-size:14px}.line .val{font-size:14px;font-weight:750;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.daybutton{display:flex;width:100%;text-align:left;align-items:center;gap:12px;background:white;border:none;padding:12px 0;border-bottom:1px solid #e6edf0;color:var(--ink)}.daybutton:last-child{border:0}.daybox{min-width:45px;padding:6px 8px;border-radius:10px;background:#eaf1f5;text-align:center}.daybox b{display:block;font-size:20px;line-height:1.05}.daybox small{font-size:10px}.daybox.holiday{background:#fff0e3;color:#9b551f}.daybox.saturday{background:#eaf2fe;color:#35649a}.daybutton .right{text-align:right;font-weight:700;font-size:13px;white-space:nowrap}.daybutton .detail{display:block;font-size:12px;color:var(--muted);margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.empty{text-align:center;padding:25px 14px;color:var(--muted);font-size:13px;line-height:1.6}.empty svg{margin:0 auto 10px;display:block;color:#9bb0bf}.chart{display:flex;align-items:flex-end;gap:5px;height:144px;margin:15px 0 9px}.bar-col{flex:1;min-width:0;background:none;border:0;padding:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}.bar-track{width:70%;height:115px;display:flex;align-items:flex-end}.bar{width:100%;border-radius:5px 5px 2px 2px;background:#a6cfca;min-height:3px}.bar.sel{background:var(--teal)}.bar-col small{font-size:10px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px;min-width:0;margin:0 0 12px}.field label{font-size:12px;font-weight:700;color:#42596b}.field .help{font-size:11px;color:var(--muted)}.span{grid-column:1/-1}input:not([type=checkbox]),select,textarea{border:1px solid #ccdbe2;background:white;border-radius:10px;padding:11px 12px;color:var(--ink);width:100%;min-height:43px;min-width:0}input[type=number]{font-variant-numeric:tabular-nums}textarea{resize:vertical;min-height:80px}.seg{display:flex;background:#e6edf0;border-radius:12px;padding:4px;gap:3px;margin:12px 0}.seg button{flex:1;min-height:37px;border:0;background:none;color:#607586;font-weight:650;font-size:12px;border-radius:9px;padding:7px}.seg button.active{background:#fff;color:var(--teal);box-shadow:0 1px 5px #102b4010}.amount-input{width:112px!important;text-align:right}.compare{display:grid;grid-template-columns:minmax(0,1fr) 105px;gap:8px;align-items:center;padding:11px 0;border-bottom:1px solid #e9eff2}.compare:last-child{border:0}.compare label{font-size:13px;font-weight:700}.compare .diff{font-size:11px;margin-top:3px;color:var(--red)}.negative{color:var(--red)!important}.positive{color:var(--teal)!important}.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #dfe7ed;z-index:10;padding:7px 8px calc(7px + env(safe-area-inset-bottom));box-shadow:0 -4px 22px #102b4008}.nav .inner{display:flex;max-width:760px;margin:auto}.nav button{background:none;border:0;color:#6b7d8c;flex:1;font-size:10px;padding:6px 2px 4px;display:flex;flex-direction:column;align-items:center;gap:5px;font-weight:600;min-width:0}.nav button svg{width:22px;height:22px}.nav button.active{color:var(--teal);font-weight:800}.nav button.active .nav-icon{background:#e3f3ef;border-radius:10px}.nav-icon{width:46px;height:29px;display:grid;place-items:center}.toast{position:fixed;bottom:calc(83px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:30;background:#102b40;color:#fff;box-shadow:0 8px 35px #102b4030;border-radius:12px;padding:13px 16px;width:max-content;max-width:calc(100% - 32px);font-size:13px}.modal-back{position:fixed;inset:0;background:#102b4077;z-index:20;display:flex;align-items:flex-end;justify-content:center;padding-top:24px}.modal{width:100%;max-width:570px;max-height:92dvh;background:var(--bg);border-radius:22px 22px 0 0;overflow:auto;padding:20px 17px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -12px 50px #102b4044}.close{font-size:25px;border:0;background:#e0e8ec;border-radius:12px;width:38px;height:38px;color:var(--ink)}.progress{height:6px;border-radius:8px;background:#e5ecef;overflow:hidden;margin-top:9px}.progress span{height:100%;display:block;background:var(--teal);border-radius:8px}.month-summary{display:grid;grid-template-columns:1fr 1fr;gap:12px}.month-summary .val{font-size:22px;font-weight:760}.link{border:0;background:none;color:var(--teal);font-weight:700;font-size:12px;padding:6px 0}.print-only{display:none}.entry-preview{border:1px solid #bfdcd4;background:#eaf6f3;padding:13px;border-radius:12px;margin:10px 0}.entry-preview .amount{font-size:23px;font-weight:800}.divider{height:1px;background:var(--line);margin:14px 0}.list-table{width:100%;border-collapse:collapse;font-size:12px}.list-table th,.list-table td{padding:10px 5px;text-align:right;border-bottom:1px solid #e8eef2}.list-table th:first-child,.list-table td:first-child{text-align:left}.list-table th{color:#61788a;font-size:10px}.list-table tr:last-child td{border-bottom:0}.status-label{margin:0 0 8px}.top-space{margin-top:16px}@media(min-width:650px){.wrap{padding:28px 20px 110px}.hero .amount{font-size:46px}.modal-back{align-items:center}.modal{border-radius:22px;max-height:90vh}.desktop-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:15px}.desktop-grid .card{height:auto}.nav{padding:8px}.grid.four{grid-template-columns:repeat(4,1fr)}}@media print{header,.nav,.period,.actions,.note,.notice,.link,.seg,.toast,.modal-back,.noprint{display:none!important}.wrap{padding:0;max-width:none}.card{box-shadow:none;border:1px solid #ddd;break-inside:avoid}.print-only{display:block}.hero{background:white;color:#102b40;border:1px solid #ddd}.hero .muted,.hero small,.hero .eyebrow{color:#647587}.hero .split{border-color:#ddd}body{background:white}}
+
+/* V2 — mobile guidance and entry ergonomics */
+button.link{min-height:34px}.nav button{min-height:51px}.nav-icon{width:42px}.guide-hero{background:linear-gradient(130deg,#102b40,#166b6c);color:white;padding:22px;border:none}.guide-hero h2{font-size:26px}.guide-hero p{margin:8px 0 15px;color:#d4e5e6;font-size:13px}.guide-hero .eyebrow{color:#b0f0dd}.guide-hero .secondary{background:white;color:var(--ink)}.guide-steps{display:grid;gap:8px}.guide-step{display:flex;align-items:center;text-align:left;width:100%;gap:12px;border:1px solid var(--line);border-radius:13px;background:#fff;padding:12px;color:var(--ink);min-height:64px}.step-no{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#e6f4f1;color:var(--teal);font-weight:800}.guide-step b{font-size:14px;display:block;margin-bottom:3px}.guide-step small{display:block;line-height:1.35}.help-search{position:relative;margin:15px 0}.help-search input{padding-left:40px}.help-search svg{position:absolute;left:13px;top:14px;color:var(--muted)}.help-topic{background:white;border:1px solid var(--line);border-radius:13px;margin:9px 0;overflow:hidden}.help-topic summary{padding:14px;cursor:pointer;font-size:14px;font-weight:720;list-style:none;display:flex;align-items:center;gap:10px;min-height:52px}.help-topic summary::-webkit-details-marker{display:none}.help-topic summary:after{content:'+';font-size:19px;color:var(--teal);margin-left:auto}.help-topic[open] summary:after{content:'−'}.help-content{padding:0 15px 15px;color:#42596b;font-size:13px;line-height:1.6}.help-content p{margin:7px 0 10px}.help-content ol,.help-content ul{padding-left:20px;margin:9px 0 12px}.help-content li{margin:6px 0}.help-content .actions{margin-top:12px}.help-content .secondary{font-size:12px}.help-content b{color:var(--ink)}.context-help{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:650;color:var(--teal);border:0;background:none;padding:9px 0;margin:3px 0 0}.context-help svg{flex:none}.quick-hours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:5px 0 10px}.quick-hours button{min-height:43px;border:1px solid #cfe0e0;background:#f4faf8;border-radius:10px;color:var(--teal);font-size:13px;font-weight:750}.quick-hours button:active{background:#d6efea}.duration-text{font-size:12px;color:var(--teal);font-weight:700;margin:4px 0 7px}.quick-entry{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px}.quick-entry button{font-size:12px;flex:1}.today-dot{display:inline-block;font-size:9px;color:var(--teal);font-weight:800;margin-left:5px}.daybutton.today .daybox{box-shadow:0 0 0 2px var(--teal)}.callout-soft{padding:13px 15px;background:#eaf5f3;border:1px solid #c7e4de;border-radius:13px;margin:12px 0;line-height:1.45;font-size:13px;color:#225f59}.help-demo-result{padding:13px;border-radius:12px;background:#e9f4f2;margin-top:12px;color:var(--teal)}.help-demo-result b{font-size:20px;display:block;color:var(--ink)}.help-demo-result small{display:block}.footer-version{text-align:center;color:var(--muted);font-size:11px;margin:20px 0 4px}.entry-section{margin:0 0 9px}.entry-section summary{cursor:pointer;font-weight:750;font-size:14px;padding:4px 0 9px}[hidden]{display:none!important}.help-topic[hidden]{display:none}.help-topic,#help-demo-title{scroll-margin-top:105px}.nav button:focus-visible{outline-offset:-2px}.small-action{min-height:43px;font-size:12px}.header-help{background:#ffffff15;border:1px solid #ffffff36;color:white;border-radius:10px;width:39px;height:39px;display:grid;place-items:center;margin-left:8px}.storage{white-space:nowrap}.nav button{font-size:10px}.help-filter-count{font-size:12px;color:var(--muted);margin:7px 0}.help-welcome{display:flex;align-items:center;gap:11px;margin:12px 0;background:white;border:1px solid var(--line);padding:13px;border-radius:14px}.help-welcome .mini-icon{margin:0;flex:none}.help-welcome b{font-size:13px}.help-welcome .muted{margin-top:3px}.help-welcome button{min-width:55px;flex:none}.help-demo .field{margin-bottom:6px}.help-section-label{margin:23px 0 10px}.save-note{font-size:12px;line-height:1.5;color:var(--muted);margin:9px 0}.entry-preview .row{align-items:flex-start}
+@media(max-width:649px){input:not([type=checkbox]),select,textarea{font-size:16px}.storage{font-size:10px}.header-help{width:35px;height:35px}header{padding-left:15px;padding-right:15px}.brand{gap:9px}.brand small{font-size:9px}.nav .inner{gap:0}.nav-icon{width:39px}.nav button{font-size:9.5px}.wrap{padding-top:17px}.compare{grid-template-columns:minmax(0,1fr) 100px}.amount-input{width:100%!important}.form-grid{gap:10px}}
+@media(max-width:350px){.brand small{letter-spacing:0;font-size:8px}.storage .dot{display:none}.nav button{font-size:9px}.nav-icon{width:36px}.quick-hours button{font-size:11px}}
+
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:12px}.cal-head{text-align:center;font-size:10px;font-weight:700;color:var(--muted);padding:4px 0}.cal-day{min-height:60px;border:1px solid var(--line);border-radius:8px;background:#f5f8fa;color:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;min-width:0;padding:4px 0;font-size:14px;font-weight:750}.cal-day small{font-size:9px;white-space:nowrap;line-height:1.15}.cal-day.sat{background:#eaf2fe}.cal-day.fest{background:#fff0e3}.cal-day.marked{border-color:#74b7aa;background:#e4f4ef;color:#075d55}.cal-day.now{outline:2px solid var(--teal);outline-offset:-2px}.cal-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin:12px 0 0}.cal-legend span:before{content:'';display:inline-block;width:10px;height:10px;border-radius:3px;border:1px solid #b6d2c9;background:#e4f4ef;margin-right:4px}.cal-legend span:nth-child(2):before{background:#fff0e3;border-color:#efcba9}.cal-legend span:nth-child(3):before{background:#eaf2fe;border-color:#bdd4f5}.native-item{padding:10px 0;border-bottom:1px solid #e8eef1}.native-item:last-child{border:0}.native-item h3{margin:0 0 4px;font-size:14px}.native-item p{margin:5px 0 9px}.native-item button{min-height:44px}.native-item input[type=time]{max-width:145px}.native-tag{display:inline-block;background:#e3f3ef;color:#09635e;font-weight:700;font-size:11px;border-radius:7px;padding:4px 8px}.calendar-mode .seg{margin-top:7px}.native-info{font-size:12px;color:var(--muted);line-height:1.5}.nav button{min-height:55px}.native-export{margin-top:10px}.native-item .actions>*{min-width:115px}@media(max-width:350px){.cal-day{min-height:54px;font-size:12px}.cal-day small{font-size:8px}.cal-grid{gap:3px}}
+@media print{.native-only,.calendar-mode,.native-export,.context-help{display:none!important}.compare{break-inside:avoid}}
+
+.launch-screen { display: none; }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .launch-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    visibility: hidden;
+    overflow: hidden;
+    color: #fff;
+    background: #102b40;
+    animation: launch-exit 1250ms linear;
+  }
+  .launch-mark {
+    position: relative;
+    width: clamp(112px, 30vmin, 142px);
+    aspect-ratio: 1;
+  }
+  .launch-mark svg { display: block; width: 100%; height: 100%; }
+  .launch-minute, .launch-hour { transform-origin: 64px 64px; }
+  .launch-minute { animation: launch-minute 930ms cubic-bezier(.45,.02,.2,1) both; }
+  .launch-hour { animation: launch-hour 930ms cubic-bezier(.45,.02,.2,1) both; }
+  .launch-name {
+    position: absolute;
+    top: calc(100% + 17px);
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -1.2px;
+    line-height: 1.1;
+    animation: launch-name 380ms 60ms ease-out backwards;
+  }
+  .launch-name span { color: #73d8cb; }
+  .launch-screen ~ :is(header, main, nav) { animation: launch-reveal 960ms step-end; }
+}
+@keyframes launch-exit {
+  0%, 77% { visibility: visible; opacity: 1; }
+  100% { visibility: hidden; opacity: 0; }
+}
+@keyframes launch-minute { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+@keyframes launch-hour { from { transform: rotate(0); } to { transform: rotate(30deg); } }
+@keyframes launch-name {
+  from { opacity: 0; transform: translateY(3px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes launch-reveal { from { visibility: hidden; } to { visibility: visible; } }
+
+.zoom-picker {
+  position: relative; display: inline-grid; place-items: center; flex: none;
+  width: 42px; height: 42px; border: 1px solid #ffffff36; border-radius: 10px;
+  color: white; background: #ffffff15; vertical-align: middle;
+}
+.zoom-picker select {
+  position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0;
+  opacity: 0; cursor: pointer; font-size: 16px;
+}
+.zoom-picker:focus-within { outline: 3px solid #4ed9c6; outline-offset: 2px; }
+.storage .header-help { margin-left: 0; }
+.storage { flex-shrink: 0; }
+.modal-tools { display: flex; align-items: center; gap: 6px; flex: none; }
+.modal-tools .zoom-picker { background: #e0e8ec; color: var(--ink); border-color: #bed0d6; }
+@media (max-width: 380px) {
+  header .inside { gap: 4px; }
+  .brand { min-width: 0; }
+  .brand small { display: block; line-height: 1.2; }
+}
+@media screen {
+  html[data-enlarged] :is(#app,.modal) {
+    zoom: var(--view-scale);
+    container-type: inline-size;
+    overflow-wrap: anywhere;
+  }
+  html[data-enlarged] .modal {
+    max-height: calc(90dvh / var(--view-scale));
+  }
+  @media (max-width: 450px) {
+    html[data-enlarged] :is(#app,.modal) {
+      padding-inline: clamp(5px, calc(7vw / var(--view-scale) - 7px), 17px);
+    }
+  }
+  @container (max-width: 425px) {
+    .desktop-grid { grid-template-columns: minmax(0,1fr); }
+    .grid.four { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .chart { overflow-x: auto; }
+    .bar-col { min-width: 23px; }
+    .list-table { display: block; max-width: 100%; overflow-x: auto; }
+    .list-table td:not(:first-child) { white-space: nowrap; }
+    .cal-grid { overflow-x: auto; grid-template-columns: repeat(7,minmax(32px,1fr)); }
+  }
+  @container (max-width: 300px) {
+    .grid, .grid.four, .desktop-grid, .form-grid, .month-summary, .compare, .hero .split { grid-template-columns: minmax(0,1fr); }
+    .card { padding: 12px clamp(5px, calc(8cqi - 10px), 12px); }
+    input:not([type=checkbox]), select, textarea { padding-inline: 5px; }
+    .row, .section-title, .seg, .cal-legend, .help-welcome { flex-wrap: wrap; }
+    .actions > *, .quick-entry > * { flex: 1 1 100%; }
+    .quick-hours { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .pill, .line .val, .daybutton .right { white-space: normal; }
+    .daybutton { flex-wrap: wrap; }
+    .seg button { min-width: 55px; }
+    .period { display: grid; grid-template-columns: 1fr 1fr; }
+    .period input { grid-column: 1 / -1; grid-row: 1; }
+    .period .arrow { width: 100%; }
+    .hero .amount { font-size: 32px; }
+    .help-content, .help-topic summary { padding-inline: 8px; }
+  }
+}
+@media print { .zoom-picker { display: none; } }
+
+.history-project { display:block; margin-top:4px; color:var(--muted); font-size:13px; overflow-wrap:anywhere; }
+.history-result .right { color:var(--teal); }
+#history-results { margin-top:10px; }
+#backup-status ul { margin:8px 0 16px; padding-left:20px; font-size:14px; }
+#backup-message:empty { display:none; }
+#backup-pending p { margin:0 0 9px; }
+
+.ux-intro{margin-bottom:15px}.ux-intro p{margin:5px 0}.ux-today .row h3,.ux-taskcard h3,.ux-section h3{margin:0}.ux-today{border-top:4px solid var(--teal)}
+.ux-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:17px 0}.ux-metrics strong{display:block;font-size:clamp(18px,5vw,25px);letter-spacing:-.4px;margin-top:5px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.ux-main{min-height:54px;font-size:16px;font-weight:750}.ux-today .ghost{margin-top:5px}.ux-section{margin-top:23px}.ux-section .period{margin-top:10px}
+.ux-taskcard{padding:15px}.ux-task{width:100%;text-align:left;display:flex;align-items:center;gap:12px;color:var(--ink);background:#fff;border:0;border-bottom:1px solid var(--line);padding:14px 0;min-height:68px}.ux-task:last-child{border-bottom:0;padding-bottom:4px}.ux-task span:nth-child(2){flex:1;min-width:0}.ux-task b{display:block;font-size:14px;line-height:1.35}.ux-task small{display:block;margin-top:4px;line-height:1.35}.ux-taskicon{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:12px;background:#e8f4f1;color:var(--teal)}
+.ux-details>summary,.ux-fold>summary{cursor:pointer;font-size:14px;font-weight:750;line-height:1.45;padding:5px 0}.ux-fold{margin:15px 0;border-top:1px solid var(--line);padding-top:10px}.ux-details[open]>summary,.ux-fold[open]>summary{margin-bottom:12px}.ux-fold .form-grid{margin-top:10px}.nav button{font-size:11px;min-height:57px}@media(max-width:350px){.nav button{font-size:10px}.ux-task{gap:8px}.ux-taskicon{flex-basis:34px;height:34px}}[data-enlarged] .ux-metrics{grid-template-columns:1fr}
+
+/* Guided setup */
+.setup-start-card{border-left:4px solid var(--teal)}
+.setup-progress{display:flex;gap:6px;margin:12px 0}.setup-progress span{height:5px;flex:1;background:var(--line);border-radius:8px}.setup-progress span.done{background:var(--teal)}
+.setup-content h3{margin:18px 0 9px}.setup-content h3:first-child{margin-top:5px}.setup-content .field{margin-bottom:14px}
+.setup-hint{color:var(--muted);font-size:13px;line-height:1.55;margin:9px 0 15px}
+.setup-content .notice p{font-size:13px}.setup-illustration{display:grid;place-items:center;width:50px;height:50px;border-radius:14px;background:#e8f4f1;color:var(--teal);margin:8px 0 14px}
+.setup-checkbox{display:flex;align-items:flex-start;gap:9px;font-size:13px;font-weight:600;line-height:1.45;margin:12px 0}.setup-checkbox input{flex:0 0 auto;margin:3px 0 0;accent-color:var(--teal)}
+.setup-review{border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0}.setup-review h3{margin-top:0}.setup-review .line{font-size:13px;gap:10px}.setup-review .line b{text-align:right}
+.setup-nav{display:grid;grid-template-columns:1fr 1.5fr;gap:9px;margin-top:18px;padding:12px 0 3px;background:white;position:sticky;bottom:0;box-shadow:0 -8px 20px #ffffffcc}.setup-nav button{min-height:48px;line-height:1.25}
+.setup-fields{margin-top:16px}.setup-start-card .ux-taskicon{flex-shrink:0}
+#setup-error[hidden],#setup-rate-fields[hidden]{display:none!important}
+
+/* Hores Pro — distinct app identity */
+:root{--teal:#5137a8;--tealDark:#39247f;--ink:#282045;--bg:#f4f2f9;--line:#e4dfef}
+header{background:#39247f}
+.logo{background:#5137a8;overflow:hidden}.logo svg{width:39px;height:39px}
+.hero,.guide-hero{background:linear-gradient(135deg,#30216c,#6144b8)}
+.nav button.active .nav-icon,.ux-taskicon,.setup-illustration{background:#eee9fb;color:#5137a8}
+.launch-screen{background:#39247f!important}.launch-name span{color:#ffd175}.launch-name{white-space:nowrap;left:50%;width:max-content;transform:translateX(-50%)}
+</style><script>
+"use strict";
+function createSalaryEngine() {
+  "use strict";
+  const fixedKeys = ["base","agreement","improvement","extraPay","kind"];
+  const variableKeys = ["productivity","sat","diets","other"];
+  const components = [...fixedKeys,...variableKeys];
+  const actualKeys = [...components,"gross","taxBase","ssBase","tax","ss","deductions","net"];
+  const money = n => Math.round((n + Number.EPSILON)*100)/100;
+  const sum = a => money(a.reduce((s,n)=>s+n,0));
+  const monthOK = m => typeof m==="string" && /^(?:19\d\d|[2-9]\d\d\d)-(0[1-9]|1[0-2])$/.test(m);
+  const own = (o,k) => Object.prototype.hasOwnProperty.call(o,k);
+  function number(v,label,max=1e8,nullable=false) {
+    if(nullable && (v===null||v===undefined)) return null;
+    if(typeof v!=="number"||!Number.isFinite(v)||v<0||v>max) throw Error("Valor no vàlid: "+label);
+    return money(v);
+  }
+  function object(v,label) {
+    if(!v||typeof v!=="object"||Array.isArray(v))throw Error("Format no vàlid: "+label);
+    return v;
+  }
+  const empty = () => ({version:1,profiles:{},months:{}});
+  function emptyProfile() {
+    return {base:0,agreement:0,improvement:0,extraPay:0,kind:0,
+      irpf:null,ssRate:null,ssCap:null,satRate:null,dietRate:null,
+      kindTax:false,kindSS:true,
+      mapExtra:"unassigned",mapNight:"unassigned",
+      rules:Object.fromEntries(variableKeys.map(k=>[k,{tax:true,ss:true}]))};
+  }
+  function emptyMonth() {
+    return {productivity:0,sat:0,diets:0,other:0,satDays:0,dietDays:0,
+      extraDeduction:0,ssOverride:null,taxBaseOverride:null,ssBaseOverride:null,
+      actual:Object.fromEntries(actualKeys.map(k=>[k,null]))};
+  }
+  function flag(v,label) {if(typeof v!=="boolean")throw Error("Indicador no vàlid: "+label);return v;}
+  function normalizeProfile(p) {
+    object(p,"condicions salarials");
+    const out=emptyProfile();
+    for(const k of fixedKeys)out[k]=number(p[k],k);
+    for(const k of ["irpf","ssRate"])out[k]=number(p[k],k,100,true);
+    for(const k of ["ssCap","satRate","dietRate"])out[k]=number(p[k],k,1e8,true);
+    for(const k of ["kindTax","kindSS"])out[k]=flag(p[k],k);
+    for(const k of ["mapExtra","mapNight"]) {
+      if(!["unassigned","ignore",...variableKeys].includes(p[k]))throw Error("Imputació no vàlida: "+k);
+      out[k]=p[k];
+    }
+    object(p.rules,"regles fiscals");
+    for(const k of variableKeys){object(p.rules[k],k);out.rules[k]={tax:flag(p.rules[k].tax,k+" IRPF"),ss:flag(p.rules[k].ss,k+" SS")};}
+    return out;
+  }
+  function normalizeMonth(m) {
+    object(m,"nòmina mensual");
+    const out=emptyMonth();
+    for(const k of [...variableKeys,"extraDeduction"])out[k]=number(m[k]??0,k);
+    for(const k of ["satDays","dietDays"])out[k]=number(m[k]??0,k,31);
+    for(const k of ["ssOverride","taxBaseOverride","ssBaseOverride"])out[k]=number(m[k],k,1e8,true);
+    if(m.actual!=null) {
+      object(m.actual,"nòmina real");
+      for(const k of actualKeys)out.actual[k]=number(m.actual[k],k,1e8,true);
+    }
+    return out;
+  }
+  function normalize(data) {
+    if(data===undefined)return empty();
+    object(data,"mòdul salarial");
+    if(data.version!==1)throw Error("Versió del mòdul salarial no compatible");
+    const out=empty();
+    for(const key of ["profiles","months"]){
+      object(data[key],key);
+      for(const [m,v] of Object.entries(data[key])){
+        if(!monthOK(m))throw Error("Mes no vàlid: "+m);
+        out[key][m]=key==="profiles"?normalizeProfile(v):normalizeMonth(v);
+      }
+    }
+    return out;
+  }
+  function profileFor(data,m) {
+    const start=Object.keys(data.profiles).filter(k=>k<=m).sort().pop();
+    return start?{start,profile:data.profiles[start]}:null;
+  }
+  function predict(data,m,source={}) {
+    const active=profileFor(data,m);
+    if(!active)return {configured:false,complete:false,issues:["Configura les condicions salarials vigents."]};
+    const p=active.profile,record=data.months[m]||emptyMonth(),issues=[];
+    const values=Object.fromEntries(components.map(k=>[k,fixedKeys.includes(k)?p[k]:record[k]]));
+    const allocations={extra:source.extra||0,overnight:source.overnight||0};
+    for(const [k,map] of [["extra",p.mapExtra],["overnight",p.mapNight]]) {
+      const n=allocations[k];
+      if(map==="unassigned"&&n!==0)issues.push("Hi ha complements sense imputació ("+(k==="extra"?"hores extres":"pernoctacions")+").");
+      if(variableKeys.includes(map))values[map]=sum([values[map],n]);
+    }
+    if(source.unknown&&(p.mapExtra!=="ignore"||p.mapNight!=="ignore"))issues.push("Hi ha registres sense tarifa vigent.");
+    if(source.example&&(p.mapExtra!=="ignore"||p.mapNight!=="ignore"))issues.push("Hi ha tarifes d'exemple al registre.");
+    for(const [k,days,rate] of [["sat",record.satDays,p.satRate],["diets",record.dietDays,p.dietRate]]) {
+      if(days&&rate===null)issues.push("Falta la tarifa diària de "+(k==="sat"?"SAT":"dietes")+".");
+      if(rate!==null)values[k]=sum([values[k],money(days*rate)]);
+    }
+    const gross=sum(Object.values(values));
+    const regular=sum(fixedKeys.filter(k=>k!=="kind").map(k=>values[k]));
+    const taxBase=record.taxBaseOverride??sum([regular,p.kindTax?values.kind:0,...variableKeys.filter(k=>p.rules[k].tax).map(k=>values[k])]);
+    const uncappedSS=record.ssBaseOverride??sum([regular,p.kindSS?values.kind:0,...variableKeys.filter(k=>p.rules[k].ss).map(k=>values[k])]);
+    const ssBase=record.ssBaseOverride??(p.ssCap===null?uncappedSS:Math.min(uncappedSS,p.ssCap));
+    const tax=p.irpf===null?null:money(taxBase*p.irpf/100);
+    const ss=record.ssOverride??(p.ssRate===null?null:money(ssBase*p.ssRate/100));
+    if(tax===null)issues.push("Falta el tipus de retenció IRPF.");
+    if(ss===null)issues.push("Falta la cotització estimada o l'import mensual de Seguretat Social.");
+    const deductions=tax===null||ss===null?null:sum([tax,ss,values.kind,record.extraDeduction]);
+    const net=deductions===null||issues.length?null:money(gross-deductions);
+    return {configured:true,complete:issues.length===0,issues,values,gross,taxBase,ssBase,tax,ss,deductions,net,active:active.start,allocations};
+  }
+  function actualSummary(a) {
+    const out={...emptyMonth().actual,...a};
+    const itemsComplete=components.every(k=>out[k]!==null);
+    const componentTotal=itemsComplete?sum(components.map(k=>out[k])):null;
+    const grossDifference=componentTotal!==null&&out.gross!==null?money(out.gross-componentTotal):null;
+    const netDifference=[out.gross,out.deductions,out.net].every(x=>x!==null)?money(out.net-(out.gross-out.deductions)):null;
+    const otherDeductions=[out.deductions,out.tax,out.ss,out.kind].every(x=>x!==null)?money(out.deductions-out.tax-out.ss-out.kind):null;
+    return {...out,componentTotal,grossDifference,netDifference,otherDeductions};
+  }
+  function compare(pred,actual) {
+    const a=actualSummary(actual);
+    const rows=[...components,"gross","taxBase","ssBase","tax","ss","deductions","net"].map(k=>{
+      const expected=pred.configured?(components.includes(k)?pred.values[k]:pred[k]):null;
+      const actualValue=a[k];
+      return {key:k,expected:expected??null,actual:actualValue,diff:pred.complete&&expected!=null&&actualValue!=null?money(actualValue-expected):null};
+    });
+    return {rows,actual:a};
+  }
+  function yearTotals(data,year) {
+    const records=Object.entries(data.months).filter(([m])=>m.startsWith(String(year)+"-")).map(([m,v])=>({month:m,...actualSummary(v.actual)})).filter(a=>actualKeys.some(k=>a[k]!==null)).sort((a,b)=>a.month.localeCompare(b.month));
+    const totals={};for(const k of ["gross","net","tax","ss","productivity","sat","diets"]) {
+      const vals=records.map(a=>a[k]).filter(v=>v!==null);
+      totals[k]={value:vals.length?sum(vals):null,count:vals.length};
+    }
+    return {records,totals};
+  }
+  return {empty,emptyProfile,emptyMonth,normalize,normalizeProfile,normalizeMonth,profileFor,predict,actualSummary,compare,yearTotals,components,actualKeys,variableKeys,monthOK};
+}
+const SalaryV4=createSalaryEngine();
+if(typeof module!=="undefined"&&module.exports)module.exports=SalaryV4;
+
+</script><script>
+"use strict";
+function createSalaryUI(){
+ "use strict";
+ const captions={base:"Salari base",agreement:"Plus conveni",improvement:"Millora voluntària",extraPay:"Prorrata pagues extres",kind:"Retribució en espècie",productivity:"Productivitat",sat:"Complement SAT",diets:"Dietes",other:"Altres meritacions",gross:"Total meritat",taxBase:"Base IRPF",ssBase:"Base cotització (estimada)",tax:"Retenció IRPF",ss:"Seguretat Social",deductions:"Total deduccions",net:"Net a percebre"};
+ const fixed=["base","agreement","improvement","extraPay","kind"];
+ const vars=SalaryV4.variableKeys;
+ const moneyAttr='type="number" min="0" max="100000000" step="0.01" inputmode="decimal"';
+ const numeric=(id,title,v,required=false,attrs=moneyAttr)=>field(id,title,v??"",attrs+(required?" required":""));
+ const value=id=>{const el=document.getElementById(id);return el.value===""?null:Number(el.value);};
+ const checked=id=>document.getElementById(id).checked;
+ const form=(id,fn)=>{const f=document.getElementById(id);f.addEventListener("input",()=>modalDirty=true);f.addEventListener("submit",e=>{e.preventDefault();try{fn()}catch(err){toast(err.message)}});};
+ const current=()=>db.salary.months[month]||SalaryV4.emptyMonth();
+ const prediction=()=>SalaryV4.predict(db.salary,month,summary(month));
+ const badge=(x)=>`<span class="pill ${x?'ok':'warn'}">${x?'Estimació disponible':'Pendent de configurar'}</span>`;
+ const button=(action,label,klass="secondary",data="")=>`<button type="button" class="${klass}" data-action="${action}" ${data}>${esc(label)}</button>`;
+ function checkbox(id,label,v){return `<label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;margin:8px 0"><input type="checkbox" id="${id}" ${v?'checked':''}> ${esc(label)}</label>`;}
+ function save(message){
+   modalDirty=false;persist();closeModal(true);render();
+   toast(storeError?"Canvis en memòria; exporta una còpia.":message);
+ }
+ function profileEditor(start){
+   const old=start?db.salary.profiles[start]:null;
+   const p=old||SalaryV4.profileFor(db.salary,month)?.profile||SalaryV4.emptyProfile();
+   const destinations=[["unassigned","Pendent d'imputar"],["ignore","No sumar (ja inclòs / no correspon)"],...vars.map(k=>[k,captions[k]])];
+   modal(old?"Editar condicions salarials":"Noves condicions salarials","Vigència per mes de nòmina. Només s'emmagatzemen al dispositiu.",`<form id="salary-profile-form"><div class="card">${field("salary-start","Vigent des del mes",start||month,'type="month" min="1900-01" max="9998-12" required '+(old?'readonly':''))}
+   <h3>Retribució fixa mensual</h3><div class="form-grid">${fixed.map(k=>numeric("sp-"+k,captions[k]+" (€)",p[k],true)).join("")}</div>
+   <h3>Retencions i cotització</h3><p class="muted">Introdueix les condicions aplicables a la teva nòmina. Si desconeixes la cotització, deixa-la buida i introdueix l'import mensual quan el coneguis.</p><div class="form-grid">${numeric("sp-irpf","IRPF (%)",p.irpf,false,'type="number" min="0" max="100" step="0.01" inputmode="decimal"')}${numeric("sp-ssRate","Cotització treballador estimada (%)",p.ssRate,false,'type="number" min="0" max="100" step="0.01" inputmode="decimal"')}${numeric("sp-ssCap","Topall base de cotització (€)",p.ssCap)}</div>${checkbox("sp-kindTax","Retribució en espècie inclosa a la base d'IRPF",p.kindTax)}${checkbox("sp-kindSS","Retribució en espècie inclosa a cotització",p.kindSS)}
+   <details class="ux-fold" open><summary>Connectar hores i pernoctacions amb la nòmina</summary><p class="muted">Selecciona on correspon sumar els imports calculats pel motor V3.1. Si un import ja figura en un complement manual, tria No sumar per no duplicar-lo.</p>
+   <div class="field"><label for="sp-mapExtra">Hores extres</label><select id="sp-mapExtra">${opts(destinations,p.mapExtra)}</select></div><div class="field"><label for="sp-mapNight">Pernoctacions</label><select id="sp-mapNight">${opts(destinations,p.mapNight)}</select></div>
+   </details><details class="ux-fold"><summary>Tarifes diàries de SAT i dietes</summary><div class="form-grid">${numeric("sp-satRate","SAT addicional (€/dia)",p.satRate)}${numeric("sp-dietRate","Dietes addicionals (€/dia)",p.dietRate)}</div>
+   </details><details class="ux-fold"><summary>Opcions fiscals dels complements</summary><p class="muted">Les opcions inicials inclouen els complements a ambdues bases; modifica-les només segons les condicions confirmades. No es determina cap exempció fiscal automàticament.</p>
+   ${vars.map(k=>`<div class="line"><b>${captions[k]}</b>${checkbox("sp-tax-"+k,"Subjecte a IRPF",p.rules[k].tax)}${checkbox("sp-ss-"+k,"Subjecte a cotització",p.rules[k].ss)}</div>`).join("")}</details>
+   </div><div class="note">La previsió és orientativa; no substitueix el càlcul oficial de la nòmina. Canviar una configuració existent recalcula els mesos afectats.</div><div class="actions"><button type="submit" class="primary">Desar condicions</button>${old?button("salary-delete-profile","Eliminar condicions","danger",'data-date="'+esc(start)+'"'):""}</div></form>`);
+   form("salary-profile-form",()=>{
+     const key=document.getElementById("salary-start").value;
+     if(!SalaryV4.monthOK(key))throw Error("Mes no vàlid");
+     if(!old&&db.salary.profiles[key])throw Error("Ja existeixen condicions per a aquest mes. Edita-les.");
+     const next=SalaryV4.emptyProfile();
+     for(const k of [...fixed,"irpf","ssRate","ssCap","satRate","dietRate"])next[k]=value("sp-"+k);
+     for(const k of ["kindTax","kindSS"])next[k]=checked("sp-"+k);
+     for(const k of ["mapExtra","mapNight"])next[k]=document.getElementById("sp-"+k).value;
+     for(const k of vars)next.rules[k]={tax:checked("sp-tax-"+k),ss:checked("sp-ss-"+k)};
+     const normalized=SalaryV4.normalizeProfile(next);
+     if(old&&!confirm("Editar aquestes condicions recalcularà l'històric afectat. Continuar?"))return;
+     db.salary.profiles[key]=normalized;save("Condicions salarials desades");
+   });
+ }
+ function monthEditor(){
+   const r=current(),p=SalaryV4.profileFor(db.salary,month)?.profile;
+   modal("Complements del mes",monthName(month),`<form id="salary-month-form"><div class="card"><h3>Imports manuals addicionals</h3><p class="muted">Aquests imports se sumen a les hores/pernoctacions imputades i a les tarifes diàries. No introdueixis dues vegades el mateix complement.</p><div class="form-grid">${vars.map(k=>numeric("sm-"+k,captions[k]+" (€)",r[k],true)).join("")}</div>
+   <h3>Dies compensats addicionals</h3><div class="form-grid">${numeric("sm-satDays","Dies de SAT",r.satDays,true,'type="number" min="0" max="31" step="0.01" inputmode="decimal"')}${numeric("sm-dietDays","Dies de dietes",r.dietDays,true,'type="number" min="0" max="31" step="0.01" inputmode="decimal"')}</div><p class="muted">SAT: ${money(p?.satRate??null)} / dia · Dietes: ${money(p?.dietRate??null)} / dia. No es dedueixen automàticament dels dies registrats.</p>
+   <details class="ux-fold"><summary>Ajustos avançats (bases i deduccions)</summary>${numeric("sm-extraDeduction","Altres deduccions (€), sense IRPF, SS ni espècie",r.extraDeduction,true)}${numeric("sm-ssOverride","Seguretat Social del treballador (€) · import manual",r.ssOverride)}${numeric("sm-taxBaseOverride","Base IRPF manual (€)",r.taxBaseOverride)}${numeric("sm-ssBaseOverride","Base cotització manual (€), ja amb topalls",r.ssBaseOverride)}<p class="muted">Deixa buits els tres ajustos manuals si vols calcular-los amb la configuració vigent.</p></details></div><div class="actions"><button type="submit" class="primary">Desar complements</button></div></form>`);
+   form("salary-month-form",()=>{const next={...r};for(const k of [...vars,"satDays","dietDays","extraDeduction","ssOverride","taxBaseOverride","ssBaseOverride"])next[k]=value("sm-"+k);db.salary.months[month]=SalaryV4.normalizeMonth(next);save("Complements desats");});
+ }
+ function actualEditor(){
+   const r=current();
+   modal("Nòmina real",monthName(month),`<form id="salary-actual-form"><div class="card"><p class="muted">Copia els imports de la nòmina real. Escriu 0 si no hi figura un concepte i deixa'l buit si no el coneixes. No s'envien dades a cap servidor.</p><h3>1. Què has cobrat?</h3><div class="form-grid">${["net","gross","deductions"].map(k=>numeric("sa-"+k,captions[k]+" (€)",r.actual[k])).join("")}</div><details class="ux-fold" ${SalaryV4.components.some(k=>r.actual[k]!==null)?"open":""}><summary>2. Detall dels conceptes de nòmina</summary><div class="form-grid">${SalaryV4.components.map(k=>numeric("sa-"+k,captions[k]+" (€)",r.actual[k])).join("")}</div></details><details class="ux-fold" ${["tax","ss","taxBase","ssBase"].some(k=>r.actual[k]!==null)?"open":""}><summary>3. Bases, IRPF i Seguretat Social</summary><div class="form-grid">${["tax","ss","taxBase","ssBase"].map(k=>numeric("sa-"+k,captions[k].replace(" (estimada)","")+" (€)",r.actual[k])).join("")}</div></details><p class="muted">El total de deduccions ha d'incloure també l'espècie, si escau.</p></div><div class="actions"><button type="submit" class="primary">Desar nòmina real</button></div></form>`);
+   form("salary-actual-form",()=>{const next={...r,actual:{}};for(const k of SalaryV4.actualKeys)next.actual[k]=value("sa-"+k);db.salary.months[month]=SalaryV4.normalizeMonth(next);save("Nòmina real desada");});
+ }
+ function homeCard(){
+   const p=prediction(),a=current().actual;
+   return `<div class="card"><div class="row spread"><h3 style="margin:0">Nòmina completa · V4</h3>${badge(p.complete)}</div><div class="month-summary top-space"><div><div class="muted">Net estimat</div><div class="val">${money(p.net??null)}</div></div><div><div class="muted">Net real</div><div class="val">${money(a.net)}</div></div></div><p class="muted">${p.complete?"Estimació segons la configuració salarial i el registre d'hores.":"Completa les condicions salarials per obtenir la previsió."}</p>${button("goto","Obrir nòmina completa","primary full",'data-page="salary"')}</div>`;
+ }
+ function satPanel(){
+   const s=summary(month),groups=new Map();
+   for(const [d,e] of entriesFor(month)){
+     if(!e.country&&!e.client&&!e.machine&&!e.night)continue;
+     const key=JSON.stringify([e.country,e.client,e.machine]);
+     const g=groups.get(key)||{country:e.country,client:e.client,machine:e.machine,entries:[]};g.entries.push([d,e]);groups.set(key,g);
+   }
+   const list=[...groups.values()].map(g=>({...g,total:aggregate(g.entries)})).sort((a,b)=>b.total.nights-a.total.nights);
+   return `<div class="card"><h3>SAT i desplaçaments registrats</h3><div class="month-summary"><div><div class="muted">Hores extres</div><div class="val">${num(s.hours)} h</div></div><div><div class="muted">Pernoctacions</div><div class="val">${s.nights}</div></div></div><p class="muted">Agrupació per país, client i màquina. Els dies registrats no equivalen necessàriament a dies de SAT indemnitzables.</p>${list.map(g=>`<div class="line"><b>${esc([g.country,g.client,g.machine].filter(Boolean).join(" · ")||"Sense projecte")}</b><div class="muted">${g.entries.length} registres · ${num(g.total.hours)} h extres · ${g.total.nights} nits</div><div class="row spread"><span class="muted">Complements V3.1</span><b>${money(g.total.total)}${g.total.unknown?" (parcial)":""}</b></div></div>`).join("")||'<p class="muted">No hi ha projectes o pernoctacions registrats en aquest període.</p>'}</div>`;
+ }
+function pageView(){
+ const p=prediction(),r=current(),a=SalaryV4.actualSummary(r.actual),c=SalaryV4.compare(p,r.actual);
+ const diffClass=x=>x==null?"muted":Math.abs(x)>db.tolerance+1e-8?"diff":"muted";
+ const hasActual=SalaryV4.actualKeys.some(k=>r.actual[k]!==null);
+ const arithmetic=[["Total meritat menys conceptes",a.grossDifference],["Net declarat menys brut − deduccions",a.netDifference]].filter(x=>x[1]!==null);
+ const task=(action,ico,title,sub,extra="")=>`<button class="ux-task" data-action="${action}" ${extra}><span class="ux-taskicon">${icon(ico,21)}</span><span><b>${title}</b><small>${sub}</small></span>${icon('chevron',17)}</button>`;
+ return `<div class="ux-intro"><div class="eyebrow">Control econòmic</div><h2>Nòmina</h2><p class="muted">Consulta la previsió i comprova què has cobrat.</p></div>${periodControl()}
+ <div class="card hero"><div class="eyebrow">Net estimat · ${monthName(month)}</div><div class="amount">${money(p.net??null)}</div><small>${p.complete?"Estimació orientativa":"Pendent de completar"}</small><div class="split"><div><small>Brut ${p.complete?'estimat':'parcial'}</small><b>${money(p.gross??null)}</b></div><div><small>Net real</small><b>${money(a.net)}</b></div></div></div>
+ <div class="card ux-taskcard"><h3>Què vols fer?</h3>
+ ${!p.configured?task("setup-open","settings","Configurar el salari pas a pas","Guia per introduir les dades de la nòmina",'data-scope="salary"'):""}
+ ${task("salary-month","plus","Afegir complements del mes","Productivitat, SAT i dietes")}
+ ${task("salary-actual","receipt",hasActual?"Editar nòmina real":"Introduir nòmina real","Imports del document de l’empresa")}
+ ${task("goto","check","Comprovar hores i pernoctacions","Conciliació detallada del registre",'data-page="payroll"')}</div>
+ ${p.issues.length&&p.configured?`<details class="card ux-details" open><summary>Què falta per calcular el net?</summary>${p.issues.map(x=>`<p class="muted">${esc(x)}</p>`).join("")}</details>`:""}
+ <details class="card ux-details" ${hasActual?'open':''}><summary>Desglossament i comparació de nòmina</summary>${p.configured?`<p class="muted">Condicions vigents des de ${esc(monthName(p.active))}.</p>`:""}${!hasActual?'<p class="muted">Introdueix la nòmina real per comparar els imports.</p>':`<div class="ux-metrics"><div><span class="muted">Net real</span><strong>${money(a.net)}</strong></div><div><span class="muted">Real − previst</span><strong>${money(c.rows.find(x=>x.key==='net').diff)}</strong></div></div>`}
+ <div style="overflow:auto"><table class="list-table"><thead><tr><th>Concepte</th><th>Previst</th><th>Real</th><th>Dif.</th></tr></thead><tbody>${c.rows.map(x=>`<tr><td>${captions[x.key]}</td><td>${money(x.expected)}</td><td>${money(x.actual)}</td><td class="${diffClass(x.diff)}">${money(x.diff)}</td></tr>`).join("")}</tbody></table></div>${arithmetic.map(([label,n])=>`<p class="${diffClass(n)}">${esc(label)}: ${money(n)}</p>`).join("")}${a.otherDeductions!==null?`<p class="muted">Altres deduccions reals inferides: ${money(a.otherDeductions)}.</p>`:""}<p class="muted">No es calculen diferències si la previsió és incompleta. Deduccions en positiu.</p></details>
+ <details class="ux-fold"><summary>SAT i desplaçaments registrats</summary>${satPanel()}</details>
+ <p class="muted">Previsió orientativa, no és un càlcul legal complet. Modifica les condicions salarials des de Més.</p>`;
+}
+ function settingsCard(){
+   const profiles=Object.entries(db.salary.profiles).sort((a,b)=>b[0].localeCompare(a[0]));
+   return `<div class="section-title"><h3>Condicions salarials V4</h3>${button("salary-profile","+ Nova","link")}</div><div class="card">${profiles.map(([m,p])=>`<div class="line"><div class="row spread"><b>Des de ${monthName(m)}</b>${button("salary-profile","Editar","link",'data-date="'+esc(m)+'"')}</div><div class="muted">Fix mensual: ${money(fixed.reduce((a,k)=>a+p[k],0))} · IRPF: ${p.irpf===null?"Pendent":num(p.irpf)+" %"}</div></div>`).join("")||'<p class="muted">No hi ha dades salarials predefinides. Crea les condicions a partir de la teva nòmina.</p>'}${button("salary-profile","Afegir condicions","secondary full")}</div><div class="section-title"><h3>Compatibilitat V3.1</h3></div><div class="card"><p>La V4 utilitza una base de dades independent. Per portar-hi les teves dades, restaura una còpia JSON de la V3.1 des del panell de còpies. Si les dues versions són al mateix origen web, també pots copiar les dades originals sense modificar-les.</p><div class="actions">${button("salary-import-v3","Copiar dades locals V3.1","secondary")}${button("salary-export-v3","Exportar format V3.1","secondary")}</div><p class="muted">L'exportació V3.1 inclou registres, tarifes, festius i conciliacions originals, però no els nous conceptes salarials. Conserva també una còpia completa de la V4.</p></div>`;
+ }
+ function statsCard(){
+   const y=SalaryV4.yearTotals(db.salary,statsYear);
+   return `<div class="section-title"><h3>Nòmines completes reals · ${statsYear}</h3></div><div class="card"><div class="month-summary"><div><div class="muted">Net declarat (${y.totals.net.count}/12 mesos)</div><div class="val">${money(y.totals.net.value)}</div></div><div><div class="muted">Brut declarat (${y.totals.gross.count}/12 mesos)</div><div class="val">${money(y.totals.gross.value)}</div></div></div><div class="line"><div class="row spread"><span>IRPF (${y.totals.tax.count}/12)</span><b>${money(y.totals.tax.value)}</b></div><div class="row spread"><span>SAT (${y.totals.sat.count}/12)</span><b>${money(y.totals.sat.value)}</b></div><div class="row spread"><span>Dietes (${y.totals.diets.count}/12)</span><b>${money(y.totals.diets.value)}</b></div></div>${y.records.length?`<div style="overflow:auto"><table class="list-table"><thead><tr><th>Mes</th><th>Brut</th><th>Net</th></tr></thead><tbody>${y.records.map(a=>`<tr><td><button class="link" data-action="salary-open-month" data-month="${a.month}">${monthName(a.month)}</button></td><td>${money(a.gross)}</td><td>${money(a.net)}</td></tr>`).join("")}</tbody></table></div>`:'<p class="muted">Encara no hi ha nòmines completes introduïdes.</p>'}<p class="muted">Totals dels imports reals introduïts. Els camps buits no es compten com a zero.</p></div>`;
+ }
+ function action(d){
+   if(d.action==="salary-delete-profile"){
+     if(!confirm("Eliminar aquestes condicions recalcularà les previsions afectades. Continuar?"))return;
+     delete db.salary.profiles[d.date];save("Condicions eliminades");return;
+   }
+   if(!canLeave())return;
+   switch(d.action){
+     case "salary-profile":profileEditor(d.date||"");break;
+     case "salary-month":monthEditor();break;
+     case "salary-actual":actualEditor();break;
+     case "salary-open-month":if(SalaryV4.monthOK(d.month)){month=d.month;statsYear=Number(month.slice(0,4));goto("salary");}break;
+     case "salary-import-v3":{
+       try{const raw=localStorage.getItem("hores.nomina.pwa.v1");if(!raw){toast("No hi ha dades V3.1 en aquest origen. Importa una còpia JSON.");break;}const old=JSON.parse(raw);if(old.salary!==undefined)throw Error("La clau V3.1 conté un format inesperat.");validate(old);androidRestore(raw);}
+       catch(e){toast("No s'han pogut copiar les dades: "+e.message);}break;
+     }
+     case "salary-export-v3":{
+       if(!confirm("Aquesta exportació exclou els nous conceptes salarials V4. Vols generar la còpia compatible amb V3.1?"))break;
+       const {salary,...legacy}=db;download("Hores_V3_compatible_"+today()+".json",JSON.stringify(legacy,null,2),"application/json");toast("Còpia compatible exportada");break;
+     }
+   }
+ }
+ return {homeCard,pageView,settingsCard,statsCard,action};
+}
+const SalaryUI=createSalaryUI();
+
+</script><script>
+(() => {
+ let installPrompt=null;
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;});
+ window.addEventListener('appinstalled',()=>{installPrompt=null;});
+ window.horesInstall=()=>alert('Aquest fitxer és autònom. Conserva’l amb el nom Hores_Pro.html i obre’l amb Chrome.');
+ const enc=new TextEncoder();
+ const xml=s=>String(s??'').replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+ const crcTable=Array.from({length:256},(_,i)=>{let c=i;for(let j=0;j<8;j++)c=c&1?0xedb88320^(c>>>1):c>>>1;return c>>>0;});
+ function crc(a){let c=0xffffffff;for(const b of a)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0;}
+ function zip(files){let parts=[],central=[],offset=0,size=0;for(const [name,value] of Object.entries(files)){let n=enc.encode(name),data=enc.encode(value),c=crc(data),h=new Uint8Array(30+n.length),v=new DataView(h.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint16(6,0x800,true);v.setUint32(14,c,true);v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);v.setUint16(26,n.length,true);h.set(n,30);let ch=new Uint8Array(46+n.length),cv=new DataView(ch.buffer);cv.setUint32(0,0x02014b50,true);cv.setUint16(4,20,true);cv.setUint16(6,20,true);cv.setUint16(8,0x800,true);cv.setUint32(16,c,true);cv.setUint32(20,data.length,true);cv.setUint32(24,data.length,true);cv.setUint16(28,n.length,true);cv.setUint32(42,offset,true);ch.set(n,46);parts.push(h,data);central.push(ch);offset+=h.length+data.length;size+=ch.length;}
+ let end=new Uint8Array(22),ev=new DataView(end.buffer);ev.setUint32(0,0x06054b50,true);ev.setUint16(8,central.length,true);ev.setUint16(10,central.length,true);ev.setUint32(12,size,true);ev.setUint32(16,offset,true);return new Blob([...parts,...central,end],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});}
+ function col(i){let s='';for(i++;i;i=Math.floor((i-1)/26))s=String.fromCharCode(65+(i-1)%26)+s;return s;}
+ function xlsx(sheets){const ns='http://schemas.openxmlformats.org/spreadsheetml/2006/main',rel='http://schemas.openxmlformats.org/officeDocument/2006/relationships',pack='http://schemas.openxmlformats.org/package/2006/relationships',head='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';let f={};f['[Content_Types].xml']=head+`<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>${sheets.map((_,i)=>`<Override PartName="/xl/worksheets/sheet${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`;f['_rels/.rels']=head+`<Relationships xmlns="${pack}"><Relationship Id="rId1" Type="${rel}/officeDocument" Target="xl/workbook.xml"/></Relationships>`;f['xl/workbook.xml']=head+`<workbook xmlns="${ns}" xmlns:r="${rel}"><sheets>${sheets.map((s,i)=>`<sheet name="${xml(s.name)}" sheetId="${i+1}" r:id="rId${i+1}"/>`).join('')}</sheets></workbook>`;f['xl/_rels/workbook.xml.rels']=head+`<Relationships xmlns="${pack}">${sheets.map((_,i)=>`<Relationship Id="rId${i+1}" Type="${rel}/worksheet" Target="worksheets/sheet${i+1}.xml"/>`).join('')}</Relationships>`;sheets.forEach((s,i)=>{f[`xl/worksheets/sheet${i+1}.xml`]=head+`<worksheet xmlns="${ns}"><sheetData>${s.rows.map((row,j)=>`<row r="${j+1}">${row.map((v,k)=>{if(v===null||v===undefined)return '';let r=col(k)+(j+1);return typeof v==='number'&&Number.isFinite(v)?`<c r="${r}"><v>${v}</v></c>`:`<c r="${r}" t="inlineStr"><is><t xml:space="preserve">${xml(v)}</t></is></c>`;}).join('')}</row>`).join('')}</sheetData></worksheet>`;});return zip(f);}
+ window.horesExportXlsx=(filename,sheets)=>{const u=URL.createObjectURL(xlsx(sheets)),a=document.createElement('a');a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3000);};
+})();
+
+</script></head><body>
+<div id="launch-screen" class="launch-screen" aria-hidden="true">
+  <div class="launch-mark">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" aria-hidden="true"><rect width="192" height="192" rx="35" fill="#5137A8"/><circle cx="83" cy="82" r="37" fill="none" stroke="#fff" stroke-width="8"/><path d="M83 58v24l16 10" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M92 121h12v25H92zM111 108h12v38h-12zM130 94h12v52h-12z" fill="#FFD175" stroke="#5137A8" stroke-width="3" stroke-linejoin="round"/></svg>
+    <div class="launch-name">Hores <span>Pro</span></div>
+  </div>
+</div>
+<script>
+(() => {
+  const screen = document.getElementById('launch-screen');
+  if (!matchMedia('screen and (prefers-reduced-motion: no-preference)').matches) {
+    screen.remove();
+    return;
+  }
+  function dismiss() {
+    screen.remove();
+    document.removeEventListener('keydown', dismiss);
+  }
+  screen.addEventListener('animationend', event => {
+    if (event.animationName === 'launch-exit') dismiss();
+  });
+  screen.addEventListener('animationcancel', event => {
+    if (event.animationName === 'launch-exit') dismiss();
+  });
+  screen.addEventListener('click', dismiss);
+  document.addEventListener('keydown', dismiss);
+})();
+</script>
+<header><div class="inside"><div class="brand"><div class="logo" id="logo"></div><div><h1>Hores <span style="color:#FFD175">Pro</span></h1><small>CONTROL LABORAL · V4.0 RC3</small></div></div><div class="storage"><span class="dot" id="storage-dot"></span><span id="storage-label">Dades locals</span><span id="zoom-slot"></span><button class="header-help" data-action="context" aria-label="Ajuda de la pantalla"><span id="header-help-icon"></span></button></div></div></header><main class="wrap" id="app"></main><nav class="nav"><div class="inner" id="nav"></div></nav><div id="overlay"></div><div id="toast" class="toast" hidden></div><script>
+
+const zoomLevels = [100, 125, 150, 175, 200];
+const zoomKey = 'hores.ui.zoom.v4';
+let viewZoom = 100;
+try {
+  const savedZoom = Number(localStorage.getItem(zoomKey));
+  if (zoomLevels.includes(savedZoom)) viewZoom = savedZoom;
+} catch { /* The preference still works for the open session. */ }
+
+function zoomControl() {
+  const options = zoomLevels.map(level =>
+    `<option value="${level}" ${level === viewZoom ? 'selected' : ''}>${level} %${level === 100 ? ' · Mida normal' : ''}</option>`
+  ).join('');
+  return `<label class="zoom-picker" title="Ampliació de la pantalla">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <circle cx="10" cy="10" r="6.6"/><path d="m15 15 5.2 5.2M7.4 10h5.2M10 7.4v5.2"/>
+    </svg>
+    <select aria-label="Ampliació de la pantalla" data-view-zoom>${options}</select>
+  </label>`;
+}
+
+function applyViewZoom() {
+  document.documentElement.style.setProperty('--view-scale', String(viewZoom / 100));
+  document.documentElement.toggleAttribute('data-enlarged', viewZoom > 100);
+  for (const control of document.querySelectorAll('[data-view-zoom]')) {
+    control.value = String(viewZoom);
+  }
+}
+
+document.getElementById('zoom-slot').innerHTML = zoomControl();
+applyViewZoom();
+document.addEventListener('change', event => {
+  if (!event.target.matches('[data-view-zoom]')) return;
+  const level = Number(event.target.value);
+  if (!zoomLevels.includes(level)) return;
+  viewZoom = level;
+  applyViewZoom();
+  try { localStorage.setItem(zoomKey, String(level)); } catch { /* Session only. */ }
+});
+
+const SEED={"version": 1, "cutoff": 10, "tolerance": 0.01, "rates": [{"date": "2025-12-01", "values": [15.0, 18.0, 22.0, 30.0, 60.0, 45.0, 90.0], "note": "Tarifes d’exemple V1"}], "holidays": [{"date": "2025-12-25", "name": "Nadal", "scope": "Estatal"}, {"date": "2025-12-26", "name": "Sant Esteve", "scope": "Catalunya"}, {"date": "2026-01-01", "name": "Cap d'Any", "scope": "Estatal"}, {"date": "2026-01-06", "name": "Reis", "scope": "Estatal"}, {"date": "2026-04-03", "name": "Divendres Sant", "scope": "Estatal"}, {"date": "2026-04-06", "name": "Dilluns de Pasqua", "scope": "Catalunya"}, {"date": "2026-05-01", "name": "Festa del Treball", "scope": "Estatal"}, {"date": "2026-06-24", "name": "Sant Joan", "scope": "Catalunya"}, {"date": "2026-08-15", "name": "Assumpció de la Mare de Déu", "scope": "Estatal"}, {"date": "2026-09-11", "name": "Diada Nacional de Catalunya", "scope": "Catalunya"}, {"date": "2026-10-12", "name": "Festa Nacional d'Espanya", "scope": "Estatal"}, {"date": "2026-12-08", "name": "Immaculada Concepció", "scope": "Estatal"}, {"date": "2026-12-25", "name": "Nadal", "scope": "Estatal"}, {"date": "2026-12-26", "name": "Sant Esteve", "scope": "Catalunya"}, {"date": "2027-01-01", "name": "Cap d'Any", "scope": "Estatal"}, {"date": "2027-01-06", "name": "Reis", "scope": "Estatal"}, {"date": "2027-03-26", "name": "Divendres Sant", "scope": "Estatal"}, {"date": "2027-03-29", "name": "Dilluns de Pasqua", "scope": "Catalunya"}, {"date": "2027-05-01", "name": "Festa del Treball", "scope": "Estatal"}, {"date": "2027-06-24", "name": "Sant Joan", "scope": "Catalunya"}, {"date": "2027-09-11", "name": "Diada Nacional de Catalunya", "scope": "Catalunya"}, {"date": "2027-10-12", "name": "Festa Nacional d'Espanya", "scope": "Estatal"}, {"date": "2027-11-01", "name": "Tots Sants", "scope": "Estatal"}, {"date": "2027-12-06", "name": "Dia de la Constitució", "scope": "Estatal"}, {"date": "2027-12-08", "name": "Immaculada Concepció", "scope": "Estatal"}, {"date": "2027-12-25", "name": "Nadal", "scope": "Estatal"}], "entries": {}, "payrolls": {}};
+SEED.salary=SalaryV4.empty();
+const Native=null;const isAndroid=false;const KEY='hores.nomina.pwa.v4';const clone=o=>JSON.parse(JSON.stringify(o));const months=['Gener','Febrer','Març','Abril','Maig','Juny','Juliol','Agost','Setembre','Octubre','Novembre','Desembre'];const short=['Gen','Feb','Mar','Abr','Mai','Jun','Jul','Ago','Set','Oct','Nov','Des'];const labels=['Hores laborables','Hores de dissabte','Hores festives','Nit laborable nacional','Nit laborable internacional','Nit festiva nacional','Nit festiva internacional'];const tariffLabels=['Laborable · €/h','Dissabte · €/h','Festiu · €/h','Nit lab. nacional · €','Nit lab. internacional · €','Nit fest. nacional · €','Nit fest. internacional · €'];const days=['Dg','Dl','Dt','Dc','Dj','Dv','Ds'];const dayNames=['Diumenge','Dilluns','Dimarts','Dimecres','Dijous','Divendres','Dissabte'];const types=['Laborable','Dissabte','Festiu'];const nights=['Nacional','Internacional'];const statuses=['Pendent','Tancada','Cobrada','Amb discrepàncies'];
+const paths={help:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8c-1.1.9-1.7 1.4-1.7 2.9M12 17h.01"/>',search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',home:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 5h2m4 0h2"/>',receipt:'<path d="M5 3l3 2 4-2 4 2 3-2v18l-3-2-4 2-4-2-3 2zM9 10h6m-6 4h6"/>',chart:'<path d="M3 3v18h18M8 16v-5m5 5V6m5 10v-8"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="7"/>',moon:'<path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11z"/>',plus:'<path d="M12 5v14M5 12h14"/>',check:'<path d="m5 12 4 4 10-10"/>',euro:'<path d="M19 6a7 7 0 1 0 0 12M4 10h11M4 14h10"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',chevron:'<path d="m9 6 6 6-6 6"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>'};const icon=(n,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[n]||paths.list}</svg>`;document.getElementById('logo').innerHTML="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 192 192\" aria-hidden=\"true\"><rect width=\"192\" height=\"192\" rx=\"35\" fill=\"#5137A8\"/><circle cx=\"83\" cy=\"82\" r=\"37\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\"/><path d=\"M83 58v24l16 10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M92 121h12v25H92zM111 108h12v38h-12zM130 94h12v52h-12z\" fill=\"#FFD175\" stroke=\"#5137A8\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>";document.getElementById('header-help-icon').innerHTML=icon('help',22);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const money=x=>x==null?'—':new Intl.NumberFormat('ca-ES',{style:'currency',currency:'EUR'}).format(x);const num=x=>new Intl.NumberFormat('ca-ES',{maximumFractionDigits:2}).format(x||0);const round=x=>Math.round((x+Number.EPSILON)*100)/100;const validDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s+'T12:00:00Z'))&&new Date(s+'T12:00:00Z').toISOString().slice(0,10)===s;const pad=n=>String(n).padStart(2,'0');const localDate=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;const today=()=>localDate(new Date());const dateOf=s=>new Date(s+'T12:00:00Z');const fmtDate=s=>s?`${s.slice(8,10)}/${s.slice(5,7)}/${s.slice(0,4)}`:'';const validMonth=s=>/^\d{4}-(0[1-9]|1[0-2])$/.test(s);const monthName=m=>`${months[Number(m.slice(5,7))-1]} ${m.slice(0,4)}`;function shiftMonth(m,k){const [y,n]=m.split('-').map(Number);const d=new Date(Date.UTC(y,n-1+k,1,12));return d.toISOString().slice(0,7)}function payrollMonth(d,cutoff){return Number(d.slice(8,10))>cutoff?shiftMonth(d.slice(0,7),1):d.slice(0,7)}function bounds(m,cutoff){return [shiftMonth(m,-1)+'-'+pad(cutoff+1),m+'-'+pad(cutoff)]}function datesIn(m,cutoff){let [a,b]=bounds(m,cutoff),out=[];let d=dateOf(a);while(d.toISOString().slice(0,10)<=b){out.push(d.toISOString().slice(0,10));d.setUTCDate(d.getUTCDate()+1)}return out}
+function readStorage(){return isAndroid?Native.loadState():localStorage.getItem(KEY)}function writeStorage(data){if(isAndroid){if(!Native.saveState(data))throw Error('No s’ha pogut escriure la base de dades')}else localStorage.setItem(KEY,data)}let db=clone(SEED),storeError=false,loadBlocked=false;try{const raw=readStorage();if(raw==='__READ_ERROR__')throw Error('Error de lectura');if(raw)db=validate(JSON.parse(raw));else writeStorage(JSON.stringify(db))}catch(e){storeError=true;loadBlocked=true;console.warn(e)}
+function persist(){currentBackupIndex=null;backupMessage='';try{if(loadBlocked)throw Error('Desat bloquejat: cal restaurar una còpia');writeStorage(JSON.stringify(db));storeError=false}catch(e){storeError=true;toast('No s’ha pogut desar al dispositiu. Exporta una còpia de seguretat.')}storageState()}
+function storageState(){document.getElementById('storage-label').textContent=storeError?'Sense desat':isAndroid?'SQLite local':'Dades locals';document.getElementById('storage-dot').style.background=storeError?'#ffbf68':'#58d4bd'}storageState();let month=payrollMonth(today(),db.cutoff),page='home',filter='all',registerView='calendar',group='client',statsYear=Number(month.slice(0,4));let timer,helpFocus='',helpQuery='',modalDirty=false,payDirty=false,configDirty=false;function toast(t){const el=document.getElementById('toast');el.textContent=t;el.hidden=false;clearTimeout(timer);timer=setTimeout(()=>el.hidden=true,3200)}
+function validate(d){if(!d||d.version!==1||!Number.isInteger(d.cutoff)||d.cutoff<1||d.cutoff>27||typeof d.tolerance!=='number'||!Number.isFinite(d.tolerance)||d.tolerance<0||!Array.isArray(d.rates)||!d.rates.length||!Array.isArray(d.holidays)||!d.entries||!d.payrolls||Array.isArray(d.entries)||Array.isArray(d.payrolls)||typeof d.entries!=='object'||typeof d.payrolls!=='object')throw Error('Format de còpia no vàlid');const out={version:1,cutoff:d.cutoff,tolerance:d.tolerance,rates:[],holidays:[],entries:{},payrolls:{}};const seen=new Set();for(const r of d.rates){if(!validDate(r.date)||seen.has(r.date)||!Array.isArray(r.values)||r.values.length!==7||r.values.some(v=>typeof v!=='number'||!Number.isFinite(v)||v<0))throw Error('Tarifa no vàlida');seen.add(r.date);out.rates.push({date:r.date,values:r.values,note:String(r.note||'')})}seen.clear();for(const h of d.holidays){if(!validDate(h.date)||seen.has(h.date))throw Error('Festiu no vàlid');seen.add(h.date);out.holidays.push({date:h.date,name:String(h.name||'Festiu'),scope:String(h.scope||'')})}for(const [date,e] of Object.entries(d.entries)){if(!validDate(date)||!e||!['',...types].includes(e.type)||!['',...nights].includes(e.night)||typeof e.hours!=='number'||!Number.isFinite(e.hours)||e.hours<0||e.hours>24)throw Error('Registre diari no vàlid');out.entries[date]={type:e.type,hours:e.hours,night:e.night,client:String(e.client||''),machine:String(e.machine||''),country:String(e.country||''),notes:String(e.notes||'')}}for(const [m,p] of Object.entries(d.payrolls)){if(!validMonth(m)||!p||!statuses.includes(p.status)||!Array.isArray(p.paid)||p.paid.length!==7||p.paid.some(v=>v!==null&&(typeof v!=='number'||!Number.isFinite(v)||v<0)))throw Error('Nòmina no vàlida');out.payrolls[m]={status:p.status,paid:p.paid}}out.salary=SalaryV4.normalize(d.salary);return out}
+function rateFor(d){return db.rates.filter(r=>r.date<=d).sort((a,b)=>b.date.localeCompare(a.date))[0]||null}function autoType(d){const w=dateOf(d).getUTCDay();return w===0||db.holidays.some(h=>h.date===d)?'Festiu':w===6?'Dissabte':'Laborable'}function calc(d,e={}){const type=e.type||autoType(d);const r=rateFor(d);const i=types.indexOf(type);const h=Number(e.hours)||0;const night=e.night||'';const j=night?(type==='Laborable'?3:5)+(night==='Internacional'?1:0):-1;const a=h?(r?round(h*r.values[i]):null):0;const b=j>=0?(r?r.values[j]:null):0;return{type,h,night,i,j,a,b,total:a===null||b===null?null:round(a+b),rate:r?.values[i]??null,example:!!r?.note?.toLowerCase().includes('exemple')}}
+function aggregate(entries){const s={hours:0,nights:0,expected:Array(7).fill(0),qty:Array(7).fill(0),unknown:0,example:false,count:0,extra:0,overnight:0,total:0};for(const [d,e] of entries){const c=calc(d,e);s.hours+=c.h;s.qty[c.i]+=c.h;if(c.j>=0){s.nights++;s.qty[c.j]++}if(c.total===null)s.unknown++;if((c.h||c.night)&&c.example)s.example=true;if(c.a!==null)s.expected[c.i]+=c.a;if(c.j>=0&&c.b!==null)s.expected[c.j]+=c.b;s.count++;}s.expected=s.expected.map(round);s.hours=round(s.hours);s.extra=round(s.expected.slice(0,3).reduce((a,b)=>a+b,0));s.overnight=round(s.expected.slice(3).reduce((a,b)=>a+b,0));s.total=round(s.extra+s.overnight);return s}const entriesFor=m=>Object.entries(db.entries).filter(([d])=>payrollMonth(d,db.cutoff)===m).sort((a,b)=>b[0].localeCompare(a[0]));const summary=m=>aggregate(entriesFor(m));function payment(m,s=summary(m)){const p=db.payrolls[m]||{status:'Pendent',paid:Array(7).fill(null)};const count=p.paid.filter(v=>v!==null).length;const complete=count===7;const total=complete?round(p.paid.reduce((a,b)=>a+b,0)):null;const diff=complete&&!s.unknown?round(total-s.total):null;const differences=p.paid.map((v,i)=>v===null||s.unknown?null:round(v-s.expected[i]));const state=s.unknown?'Falta tarifa':count===0?'Sense revisar':!complete?'Incompleta':differences.some(v=>Math.abs(v)>db.tolerance+1e-8)?'Amb discrepàncies':'Correcta';return{...p,count,complete,total,diff,differences,state}}
+const pill=(state)=>`<span class="pill ${state==='Correcta'?'ok':state==='Amb discrepàncies'?'bad':state==='Sense revisar'?'':'warn'}">${esc(state)}</span>`;const heading=(label,sub)=>`<div class="eyebrow">Control personal</div><h2>${label}</h2><div class="muted">${sub}</div>${page==='help'?'':`<button class="context-help noprint" data-action="context">${icon('help',16)} Com funciona aquesta pantalla?</button>`}`;function periodControl(){return `<div class="period noprint"><button class="arrow" data-action="month" data-delta="-1" aria-label="Nòmina anterior">‹</button><input id="month" type="month" aria-label="Mes de nòmina" value="${month}" min="1900-01" max="9998-12"><button class="arrow" data-action="month" data-delta="1" aria-label="Nòmina següent">›</button></div><div class="row spread" style="margin-bottom:13px"><span class="muted">${fmtDate(bounds(month,db.cutoff)[0])} – ${fmtDate(bounds(month,db.cutoff)[1])}</span>${month===payrollMonth(today(),db.cutoff)?'<span class="pill ok">En curs</span>':'<button class="link noprint" data-action="current">Nòmina actual</button>'}</div>`}
+const kpi=(i,label,val)=>`<div class="card kpi"><div class="mini-icon">${icon(i,20)}</div><div class="label">${label}</div><div class="val">${val}</div></div>`;const warning=s=>s.unknown?`<div class="note">Hi ha ${s.unknown} registre(s) sense tarifa vigent. Els imports mostrats són parcials.</div>`:s.example?`<div class="note">Imports calculats amb tarifes d'exemple. Revisa-les a Configuració abans de conciliar.</div>`:'';function yearData(y){return Array.from({length:12},(_,i)=>{const m=`${y}-${pad(i+1)}`;const s=summary(m);return{m,...s,p:payment(m,s)}})}
+function chart(data,selected=month){const max=Math.max(1,...data.map(x=>x.total));return `<div class="chart" aria-label="Gràfic d'imports mensuals">${data.map((x,i)=>`<button class="bar-col" data-action="openmonth" data-month="${x.m}" aria-label="${monthName(x.m)} ${money(x.total)}" title="${monthName(x.m)} · ${money(x.total)}"><div class="bar-track"><div class="bar ${x.m===selected?'sel':''}" style="height:${Math.max(3,100*x.total/max)}%"></div></div><small>${short[i]}</small></button>`).join('')}</div>`}
+function home(){
+ const d=today(),e=db.entries[d],s=summary(month),p=SalaryV4.predict(db.salary,month,s),actual=db.salary.months[month]?.actual?.net??null;
+ return `<section class="ux-intro"><div class="eyebrow">El teu registre personal</div><h2>Bon dia!</h2><p class="muted">${dayNames[dateOf(d).getUTCDay()]} · ${fmtDate(d)}</p></section>
+ <div class="card ux-today"><div class="row spread"><h3>Avui</h3><span class="pill ${e?'ok':'warn'}">${e?'Registrat':'Sense registre'}</span></div>
+ <div class="ux-metrics"><div><span class="muted">Hores extres</span><strong>${e?num(e.hours)+' h':'—'}</strong></div><div><span class="muted">Pernoctació</span><strong>${e?esc(e.night||'Cap'):'—'}</strong></div></div>
+ ${e?`<p class="muted">Complement del dia: ${money(calc(d,e).total)}${calc(d,e).example?' · tarifa d’exemple':''}</p>`:''}
+ <button class="primary full ux-main" data-action="today-entry">${icon(e?'check':'plus',23)} ${e?'Editar registre d’avui':'Registrar avui'}</button>
+ <button class="ghost full" data-action="new">Registrar una altra data</button></div>
+ <section class="ux-section"><h3>Resum del mes</h3>${periodControl()}<div class="card hero"><div class="eyebrow">${monthName(month)}</div><div class="amount">${money(s.total)}</div><small>Complements bruts previstos${s.unknown?' · parcial':''}</small><div class="split"><div><small>Hores extres</small><b>${num(s.hours)} h</b></div><div><small>Pernoctacions</small><b>${s.nights} nits</b></div></div>${s.example?'<p class="muted">Tarifes d’exemple: revisa-les a Més.</p>':''}</div>
+ <div class="card"><div class="row spread"><h3>Nòmina</h3>${icon('receipt',21)}</div><div class="ux-metrics"><div><span class="muted">Net estimat</span><strong>${money(p.net??null)}</strong></div><div><span class="muted">Net real</span><strong>${money(actual)}</strong></div></div>
+ ${p.complete?'':'<p class="muted">Configura el salari per obtenir una previsió.</p>'}
+ <button class="secondary full" data-action="goto" data-page="salary">Veure nòmina ${icon('chevron',16)}</button></div></section>
+ <div id="home-backup" class="notice noprint" hidden>Hi ha canvis pendents de còpia. <button class="link" data-action="goto" data-page="settings">Fer còpia</button></div>
+ <div class="section-title"><h3>Últims registres</h3><button class="link" data-action="goto" data-page="register">Veure tots ›</button></div><div class="card">${entriesFor(month).length?entriesFor(month).slice(0,3).map(([d,e])=>dayRow(d,e)).join(''):empty('No hi ha registres en aquest període.')}</div>`;
+}
+function empty(t){return `<div class="empty">${icon('calendar',33)}${esc(t)}</div>`}function dayRow(d,e){const w=dateOf(d).getUTCDay(),c=calc(d,e||{}),marked=!!e;const detail=marked?[e.hours?`${num(e.hours)} h`:null,e.night?`Nit ${e.night.toLowerCase()}`:null,e.client||null,e.machine||null].filter(Boolean).join(' · ')||'Registre sense complements':db.holidays.find(x=>x.date===d)?.name||c.type;return `<button class="daybutton ${d===today()?'today':''}" data-action="edit" data-date="${d}"><span class="daybox ${c.type==='Festiu'?'holiday':c.type==='Dissabte'?'saturday':''}"><b>${Number(d.slice(8,10))}</b><small>${days[w]} · ${short[Number(d.slice(5,7))-1]}</small></span><span class="flex"><b>${dayNames[w]}${d===today()?'<span class="today-dot">AVUI</span>':''}${marked?'':' <span class="muted" style="font-weight:500">· '+esc(c.type)+'</span>'}</b><span class="detail">${esc(detail)}</span></span><span class="right">${marked?money(c.total):'<span class="muted">Afegir</span>'}</span>${icon('chevron',15)}</button>`}
+function calendarView(){const ds=datesIn(month,db.cutoff),offset=(dateOf(ds[0]).getUTCDay()+6)%7;return `<div class="card"><div class="row spread"><b>Calendari de liquidació</b><span class="native-tag">${ds.length} dies</span></div><div class="muted" style="margin-top:6px">Toca un dia per editar-lo. El calendari mostra el període de nòmina, no el mes natural.</div><div class="cal-grid">${['Dl','Dt','Dc','Dj','Dv','Ds','Dg'].map(x=>`<div class="cal-head">${x}</div>`).join('')}${Array.from({length:offset},()=>'<div></div>').join('')}${ds.map(d=>{const e=db.entries[d],t=e?.type||autoType(d);return `<button class="cal-day ${e?'marked':t==='Festiu'?'fest':t==='Dissabte'?'sat':''} ${d===today()?'now':''}" data-action="edit" data-date="${d}" aria-label="${fmtDate(d)} · ${t}${e?' · '+num(e.hours)+' hores':''}"><span>${d.slice(8)}</span><small>${short[Number(d.slice(5,7))-1]}</small><small>${e?(num(e.hours)+' h'+(e.night?' · N':'')):'—'}</small></button>`}).join('')}</div><div class="cal-legend"><span>Registrat</span><span>Festiu</span><span>Dissabte</span></div><div class="muted" style="margin-top:7px">N = pernoctació. El contorn verd identifica el dia d'avui.</div></div>`}
+function register(){if(registerView==='history')return historyView();const s=summary(month),entries=entriesFor(month),ds=datesIn(month,db.cutoff).reverse();return `${heading('Registre diari','Un registre per data. El període es calcula automàticament.')}${registerViews()}${periodControl()}<div class="card"><div class="month-summary"><div><div class="muted">Hores extres</div><div class="val">${num(s.hours)} h</div></div><div><div class="muted">Import previst</div><div class="val">${money(s.total)}</div></div></div></div><div class="actions"><button class="primary" data-action="today-entry">${icon('plus',19)} Registrar avui</button><button class="secondary" data-action="new">Una altra data</button></div>${registerView==='calendar'?calendarView():`<div class="seg"><button data-action="filter" data-filter="all" class="${filter==='all'?'active':''}">Tots els dies</button><button data-action="filter" data-filter="recorded" class="${filter==='recorded'?'active':''}">Amb registre (${entries.length})</button></div><div class="card">${(filter==='all'?ds:entries.map(x=>x[0])).map(d=>dayRow(d,db.entries[d])).join('')||empty('No hi ha cap registre desat en aquest període.')}</div>`}`}
+
+function payroll(){const s=summary(month),p=payment(month,s);return `${heading('Comprova la nòmina','Compara els set conceptes amb els imports de la nòmina real.')}${periodControl()}<div class="card hero"><div class="eyebrow">Import previst · ${monthName(month)}</div><div class="amount">${money(s.total)}</div><small>${num(s.hours)} h extres · ${s.nights} pernoctacions</small><div class="split"><div><small>Cobrat</small><b>${money(p.total)}</b></div><div><small>Diferència</small><b>${money(p.diff)}</b></div></div></div>${warning(s)}<div class="card"><div class="row spread"><h3 style="margin:0">Conciliació</h3>${pill(p.state)}</div><p class="muted">Introdueix l'import brut de cada concepte. Escriu 0 si no apareix; deixa buit si encara no l'has revisat.</p>${isAndroid?`<button class="secondary full native-only" data-action="view-pdf">Consultar la nòmina en PDF</button><p class="native-info">Obre el PDF amb el visor del mòbil i torna aquí per copiar-ne els imports. No hi ha extracció automàtica ni OCR.</p>`:''}<form id="pay-form"><div class="field"><label for="pay-status">Estat de gestió</label><select id="pay-status">${statuses.map(x=>`<option ${x===p.status?'selected':''}>${x}</option>`).join('')}</select></div>${labels.map((l,i)=>`<div class="compare"><div><label for="paid${i}">${l}</label><div class="muted">${num(s.qty[i])} ${i<3?'h':'nits'} · ${money(s.expected[i])} previst</div>${p.differences[i]!==null?`<div class="${Math.abs(p.differences[i])<=db.tolerance?'muted':'diff'}">Diferència: ${money(p.differences[i])}</div>`:''}</div><input class="amount-input" id="paid${i}" type="number" min="0" step="0.01" inputmode="decimal" placeholder="—" value="${p.paid[i]??''}" aria-label="Import cobrat: ${l}"></div>`).join('')}<div class="actions"><button class="secondary small-action" type="button" data-action="zero-empty">Posar 0 als camps buits</button><button class="ghost small-action" type="button" data-action="help-topic" data-topic="payroll">${icon('help',17)} Com comparar?</button></div><div class="notice" id="pay-preview">${p.count}/7 imports introduïts. ${p.complete?'Total: '+money(p.total):'Pendent de completar.'}</div><div class="actions"><button class="primary" type="submit">${icon('check',19)} Desar comprovació</button></div></form></div><div class="card"><h3>Informe del període</h3><div class="muted">${monthName(month)} · ${fmtDate(bounds(month,db.cutoff)[0])} – ${fmtDate(bounds(month,db.cutoff)[1])}</div><table class="list-table"><thead><tr><th>Concepte</th><th>Quant.</th><th>Previst</th><th>Cobrat</th></tr></thead><tbody>${labels.map((l,i)=>`<tr><td>${l}</td><td>${num(s.qty[i])}</td><td>${money(s.expected[i])}</td><td>${money(p.paid[i])}</td></tr>`).join('')}<tr><td><b>Total</b></td><td></td><td><b>${money(s.total)}</b></td><td><b>${money(p.total)}</b></td></tr></tbody></table><div class="actions top-space noprint"><button class="secondary" data-action="csv">${icon('download',19)} Exportar CSV</button><button class="secondary" data-action="print">Imprimir / PDF</button><button class="secondary" data-action="xlsx">Exportar Excel</button></div></div><p class="muted">Diferència = import cobrat − import previst. Si és negativa, falta cobrar segons les tarifes configurades.</p>`}
+function stats(){const data=yearData(statsYear),entries=Object.entries(db.entries).filter(([d])=>payrollMonth(d,db.cutoff).startsWith(String(statsYear))),s=aggregate(entries),paid=data.filter(x=>x.p.complete),groups=Object.create(null);for(const [d,e] of entries){const key=e[group]||'Sense especificar';(groups[key]||(groups[key]=[])).push([d,e])}const gs=Object.entries(groups).map(([name,arr])=>({name,...aggregate(arr)})).sort((a,b)=>b.total-a.total);return `${heading('Estadístiques','Històric per exercici de nòmina i anàlisi dels desplaçaments.')}<div class="period"><button class="arrow" data-action="year" data-delta="-1" aria-label="Any anterior">‹</button><input id="stats-year" type="number" min="1900" max="9998" value="${statsYear}" aria-label="Any de nòmina" style="font-weight:750;text-align:center"><button class="arrow" data-action="year" data-delta="1" aria-label="Any següent">›</button></div><div class="card hero"><div class="eyebrow">Exercici ${statsYear}</div><div class="amount">${money(s.total)}</div><small>Complements previstos ${s.unknown?'· parcial':''}</small><div class="split"><div><small>Hores extres</small><b>${num(s.hours)} h</b></div><div><small>Pernoctacions</small><b>${s.nights}</b></div></div></div><div class="grid">${kpi('receipt','Nòmines revisades',`${paid.length}/12`)}${kpi('euro','Cobrat conciliat',paid.length?money(round(paid.reduce((a,x)=>a+x.p.total,0))):'—')}</div>${warning(s)}<div class="section-title"><h3>Evolució mensual</h3></div><div class="card">${chart(data)}<table class="list-table"><thead><tr><th>Nòmina</th><th>Hores</th><th>Nits</th><th>Previst</th></tr></thead><tbody>${data.map(x=>`<tr><td><button class="link" data-action="openmonth" data-month="${x.m}">${months[Number(x.m.slice(5))-1]}</button></td><td>${num(x.hours)}</td><td>${x.nights}</td><td>${money(x.total)}</td></tr>`).join('')}</tbody></table></div><div class="section-title"><h3>Distribució per projecte</h3></div><div class="seg">${[['client','Client'],['machine','Màquina'],['country','País']].map(([key,l])=>`<button class="${group===key?'active':''}" data-action="group" data-group="${key}">${l}</button>`).join('')}</div><div class="card">${gs.length?gs.map(x=>`<div class="line"><div class="row spread"><b style="overflow-wrap:anywhere">${esc(x.name)}</b><span class="val">${money(x.total)}</span></div><div class="muted">${num(x.hours)} h · ${x.nights} nits</div><div class="progress"><span style="width:${s.total?100*x.total/s.total:0}%"></span></div></div>`).join(''):empty('Sense dades per a aquest exercici.')}</div><button class="secondary full" data-action="csv-year">${icon('download',19)} Exportar registre anual CSV</button><button class="secondary full native-export" data-action="xlsx-year">Exportar registre anual Excel</button>`}
+function nativeSettings(){if(!isAndroid)return `<div class="section-title"><h3>Hores Pro · HTML autònom</h3></div><div class="card"><p class="native-info">Conserva aquest fitxer amb el nom Hores_Pro.html. No substitueixis el fitxer de la versió anterior. Les dues versions tenen claus de dades diferents; el desament local dels fitxers HTML depèn del navegador i la ubicació del fitxer.</p><p class="native-info">Exporta una còpia JSON abans de canviar de fitxer o de navegador.</p></div>`;let n={};try{n=JSON.parse(Native.options())}catch(e){}return `<div class="section-title"><h3>Funcions Android</h3></div><div class="card"><div class="native-item"><h3>Recordatori diari</h3><div class="muted">${n.reminder?'Activat · '+esc(n.time):'Desactivat'}</div><p class="native-info">Recordatori aproximat a l'hora indicada; Android pot retardar-lo per estalvi de bateria.</p><div class="actions"><input aria-label="Hora del recordatori" id="reminder-time" type="time" value="${esc(n.time||'19:00')}"><button class="secondary" data-action="reminder-on">Activar / canviar</button><button class="ghost" data-action="reminder-off">Desactivar</button></div></div><div class="native-item"><h3>Bloqueig d'accés</h3><div class="muted">${n.lock?'Activat':'Desactivat'}</div><p class="native-info">Autenticació amb empremta o credencial del dispositiu, segons la versió d'Android. No xifra la base de dades. Requereix bloqueig de pantalla configurat.</p><button class="secondary full" data-action="lock-toggle" data-enabled="${n.lock?'0':'1'}">${n.lock?'Desactivar':'Activar'} bloqueig</button></div><div class="native-item"><h3>Desament local</h3><p class="native-info">SQLite dins l'aplicació, sense permisos d'Internet. Desa una còpia JSON amb el selector de fitxers; pots triar Google Drive si el proveïdor està disponible. La sincronització no és automàtica.</p></div></div>`}
+function settings(){const active=rateFor(today());return `${heading('Més','Tarifes, salari, còpies de seguretat i ajuda.')}${SetupWizard.card()}<div class="card ux-taskcard"><button class="ux-task" data-action="goto" data-page="help"><span class="ux-taskicon">${icon('help',21)}</span><span><b>Ajuda i manual</b><small>Com funciona l’aplicació</small></span>${icon('chevron',17)}</button></div>${backupPanel()}${SalaryUI.settingsCard()}<div class="section-title"><h3>Període de liquidació</h3></div><div class="card"><form id="config-form"><div class="form-grid"><div class="field"><label for="cutoff">Dia de tancament</label><input id="cutoff" type="number" min="1" max="27" required value="${db.cutoff}"></div><div class="field"><label for="tolerance">Tolerància (€)</label><input id="tolerance" type="number" min="0" step="0.01" required value="${db.tolerance}"></div></div><div class="notice">La nòmina va del dia ${db.cutoff+1} del mes anterior al ${db.cutoff} del mes actual. Canviar el tancament reassigna tots els registres.</div><button class="secondary full" type="submit">Desar configuració</button></form></div><div class="section-title"><h3>Històric de tarifes</h3><button class="link" data-action="rate-new">+ Nova tarifa</button></div><div class="card">${db.rates.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(r=>`<div class="line"><div class="row spread"><b>Des de ${fmtDate(r.date)}</b>${r.date===active?.date?'<span class="pill ok">Vigent</span>':''}</div><div class="muted" style="margin:6px 0">${esc(r.note||'Tarifa configurada')}</div><div class="row spread"><span class="muted">${money(r.values[0])} · ${money(r.values[1])} · ${money(r.values[2])} / h</span><button class="link" data-action="rate-edit" data-date="${r.date}">Editar</button></div></div>`).join('')}<div class="note">Les tarifes inicials de l'Excel són d'exemple. Afegeix una tarifa amb la seva data d'efecte. Dissabtes, diumenges i festius comparteixen tarifa de nit festiva.</div></div><div class="section-title"><h3>Festius</h3><button class="link" data-action="holiday-new">+ Afegir festiu</button></div><div class="card"><div class="notice">Calendari 2025–2027 importat de l'Excel V2. Completa els festius locals i el calendari 2028 i posteriors. Els diumenges són festius automàticament.</div><details><summary style="cursor:pointer;font-size:13px;font-weight:700;padding:7px 0">Consultar ${db.holidays.length} dates configurades</summary>${db.holidays.slice().sort((a,b)=>a.date.localeCompare(b.date)).map(h=>`<div class="line row"><div class="flex"><b>${esc(h.name)}</b><div class="muted">${fmtDate(h.date)} · ${esc(h.scope)}</div></div><button class="link" data-action="holiday-edit" data-date="${h.date}">Editar</button></div>`).join('')}</details></div>${nativeSettings()}`}
+
+const topicData=[
+{id:'start',icon:'check',title:'Primers passos: què he de fer?',keywords:'començar estrenar configuracio preus tarifa',body:()=>`<p>Abans de registrar hores reals, configura els preus que aplica l'empresa. L'aplicació comença amb les tarifes d'exemple de l'Excel.</p><ol><li><b>Configuració:</b> verifica el tancament (dia ${db.cutoff}), les set tarifes i els festius.</li><li><b>Registre:</b> introdueix les hores i la nit del dia treballat. No cal emplenar client, màquina ni país.</li><li><b>Nòmina:</b> quan rebis el document, introdueix els set imports bruts reals.</li><li><b>Còpia:</b> exporta el JSON després de revisar la nòmina.</li></ol><div class="actions"><button class="secondary" data-action="goto" data-page="settings">Obrir configuració</button><button class="secondary" data-action="today-entry">Registrar avui</button></div>`},
+{id:'home',icon:'home',title:'Inici: com interpretar els imports?',keywords:'dashboard resum acumulat brut net import pendent',body:()=>`<p>La targeta principal mostra els complements bruts previstos de la nòmina seleccionada: hores extres i pernoctacions. <b>No és el sou net ni la nòmina completa.</b></p><p>El selector de mes controla el període que consultes. Les fletxes permeten avançar o retrocedir. Toca una barra del gràfic anual per obrir aquell mes.</p><p>El cobrat només apareix quan els set imports estan introduïts. Un guió (—) indica que encara no disposem del valor complet.</p><button class="secondary full" data-action="goto" data-page="home">Anar a l'inici</button>`},
+{id:'period',icon:'calendar',title:'Període de nòmina: del dia 11 al 10',keywords:'mes anterior actual canvi any desembre gener data tancament liquidacio',body:()=>{const m=month, [a,b]=bounds(m,db.cutoff);return `<p>El nom de la nòmina correspon al mes de tancament, no necessàriament al mes en què has treballat.</p><div class="callout-soft"><b>Nòmina de ${monthName(m)}</b><br>${fmtDate(a)} — ${fmtDate(b)}<br>Dia ${db.cutoff}: encara entra al període actual.<br>Dia ${db.cutoff+1}: passa a la nòmina següent.</div><p>Per exemple, amb el tancament el dia 10, el 10/12/2026 pertany a desembre de 2026 i l'11/12/2026 a gener de 2027.</p><p>Les pernoctacions s'imputen amb el mateix criteri. Canviar el tancament a Configuració reassigna també els registres anteriors.</p>`}},
+{id:'register',icon:'calendar',title:'Registrar hores, editar o eliminar un dia',keywords:'afegir avui data copiar client maquina hores minuts decimal eliminar',body:()=>`<ol><li>Toca <b>Registrar avui</b> o selecciona una data del calendari de registre.</li><li>Indica les hores extres. Els botons +15 min, +30 min i +1 h faciliten l'entrada.</li><li>Selecciona una pernoctació només si correspon.</li><li>Opcionalment, afegeix client, màquina, país o observacions. Pots recuperar les dades del projecte anterior.</li><li>Revisa l'import estimat i toca <b>Desar registre</b>.</li></ol><p>Hi ha un sol registre per data. Si ja existeix, s'obre per editar-lo; no s'afegeix una segona línia. L'opció Eliminar demana confirmació.</p><div class="actions"><button class="secondary" data-action="today-entry">Provar registre d'avui</button><button class="secondary" data-action="goto" data-page="register">Veure registre</button></div>`},
+{id:'hours',icon:'clock',title:'Hores i minuts: com convertir-los?',keywords:'decimal fraccions mitja hora 15 30 45 1,5 1.5 calculadora simulador',body:()=>`<p>Les hores s'emmagatzemen en format decimal. No escriguis 1,30 si vols dir una hora i mitja: el valor correcte és <b>1,50 h</b>.</p><table class="list-table"><thead><tr><th>Temps</th><th>Hores decimals</th></tr></thead><tbody><tr><td>15 minuts</td><td>0,25 h</td></tr><tr><td>30 minuts</td><td>0,50 h</td></tr><tr><td>45 minuts</td><td>0,75 h</td></tr><tr><td>1 h 30 min</td><td>1,50 h</td></tr></tbody></table><p>Utilitza la calculadora de sota per practicar sense modificar cap registre.</p><button class="secondary full" data-action="demo-scroll">Obrir calculadora d'exemple</button>`},
+{id:'nights',icon:'moon',title:'Pernoctacions, dissabtes i festius',keywords:'nit nacional internacional diumenge tipus automàtic dia laborable vacances',body:()=>`<p>Selecciona <b>Cap</b>, <b>Nacional</b> o <b>Internacional</b>. Es pot registrar una nit encara que no hi hagi hores extres aquell dia.</p><p>El tipus automàtic considera diumenges i dates del calendari com a festius, dissabtes com a categoria pròpia i la resta com a laborables. Un festiu que cau en dissabte preval com a festiu.</p><p>Tal com a la V1, les nits de dissabte, diumenge i festiu comparteixen les dues tarifes de nit festiva. Si necessites un criteri diferent, revisa el tipus de dia manualment. Confirma la regla de l'empresa.</p><p>Els festius locals i els de 2028 i anys posteriors s'han d'introduir a Configuració.</p><button class="secondary full" data-action="goto" data-page="settings">Revisar festius i tarifes</button>`},
+{id:'payroll',icon:'receipt',title:'Comprovar una nòmina real pas a pas',keywords:'conciliacio cobrat diferencia negativa discrepancia 0 buit pendent brut estat',body:()=>`<ol><li>Selecciona el mes de nòmina correcte i comprova les dates.</li><li>Localitza els imports bruts dels set complements a la nòmina real.</li><li>Introdueix cada import al camp corresponent. Escriu 0 si no s'ha pagat aquell concepte; deixa'l buit si no l'has comprovat.</li><li>Desa la comprovació i revisa les diferències.</li></ol><div class="callout-soft"><b>Exemple:</b> 180 € previstos i 160 € cobrats → diferència de −20 €. Una diferència negativa indica menys import cobrat que el calculat.</div><p>Es compara cada concepte independentment, encara que el total coincideixi. La tolerància configurada determina quina diferència s'admet. La verificació no garanteix que la tarifa o els registres siguin correctes.</p><p>L'estat de gestió (Pendent, Tancada, Cobrada o Amb discrepàncies) és manual; el resultat de la conciliació es calcula automàticament.</p><button class="secondary full" data-action="goto" data-page="payroll">Obrir nòmina</button>`},
+{id:'settings',icon:'settings',title:'Configurar tarifes i mantenir l’històric',keywords:'preu euros conveni vigent data efecte augment tarifes tolerancia',body:()=>`<p>Hi ha tres tarifes d'hores (laborable, dissabte i festiu) i quatre de nit (laborable o festiva, nacional o internacional).</p><p>Si augmenten els preus, crea una <b>Nova tarifa</b> amb la data d'entrada en vigor. Cada registre utilitzarà la tarifa vigent de la seva data. Editar o eliminar una tarifa antiga pot recalcular els imports passats.</p><p>Les tarifes inicials són exemples, no preus confirmats. Si introdueixes una tarifa real anterior a la primera nòmina, assegura't que no queda substituïda per una tarifa d'exemple posterior.</p><button class="secondary full" data-action="goto" data-page="settings">Obrir configuració</button>`},
+{id:'stats',icon:'chart',title:'Consultar estadístiques i exportar a Excel',keywords:'historic any mes client projecte maquina pais csv grafic informes imprimir pdf',body:()=>`<p>A Estadístiques pots triar l'any de nòmina i agrupar els registres per client, màquina o país. Les dades sense aquests camps apareixen com a Sense especificar.</p><p>Exporta el registre anual a CSV per obrir-lo amb Excel. Des de Nòmina també pots exportar un mes o imprimir-ne un informe en PDF amb el navegador.</p><p>El CSV és una exportació de lectura; no és una còpia completa de la configuració ni dels imports cobrats.</p><button class="secondary full" data-action="goto" data-page="stats">Obrir estadístiques</button>`},
+{id:'backup',icon:'download',title:'Còpies de seguretat i canvi de mòbil',keywords:'dades locals json restaurar transferir sincronitzar excel recuperar privat servidor',body:()=>`<p>${isAndroid?'Les dades viuen a la base SQLite del dispositiu.':'Les dades de l’aplicació web viuen al navegador.'} No hi ha sincronització automàtica entre mòbils, ordinadors o l'Excel.</p><ol><li>A Configuració toca <b>Exportar còpia</b> i desa el fitxer JSON. Si el navegador el descarrega, confirma-ho amb <b>He desat el fitxer</b> quan el tinguis.</li><li>Per canviar de mòbil, obre l'aplicació al nou dispositiu.</li><li>Toca Restaurar còpia i selecciona el fitxer JSON. La restauració substitueix les dades existents: exporta-les abans.</li></ol><p>La V3 manté el format de còpia de les versions V1 i V2. Per migrar de la V2 web o la V3 Android, exporta la còpia JSON de la versió anterior i restaura-la aquí. Conserva-la abans de desinstal·lar o canviar de mòbil.</p><div class="actions"><button class="secondary" data-action="backup">Exportar còpia ara</button><button class="secondary" data-action="goto" data-page="settings">Restaurar a Config.</button></div>`},
+{id:'install',icon:'help',title:'Obrir Hores Pro HTML',keywords:'android chrome html offline',body:()=>`<p>Obre el fitxer Hores_Pro.html amb Chrome. Conserva l'HTML anterior amb el seu nom i exporta una còpia de seguretat abans de canviar de fitxer.</p>`},
+{id:'calendar',icon:'calendar',title:'Calendari del període de nòmina',keywords:'calendari registre visual dates mes festiu dissabte dies',body:()=>`<p>Obre Registre i selecciona Calendari. Cada casella correspon a un dia del període de liquidació, del ${db.cutoff+1} del mes anterior al ${db.cutoff} del mes actual. Toca una data per crear o editar-ne el registre.</p><p>El verd indica un registre desat, el blau un dissabte sense registre i el taronja un festiu sense registre. Pots passar a Llista de dies per consultar el detall. A Historial pots cercar un client o una màquina en tots els anys i veure el total d’hores i nits.</p><button class="secondary full" data-action="goto" data-page="register">Obrir registre</button>`},
+{id:'android',icon:'settings',title:'Dades locals, documents i limitacions',keywords:'recordatori notificacions empremta pin biometria google drive sqlite excel xlsx android pdf',body:()=>`<p>Aquesta versió web funciona amb dades locals del navegador, sense servidor de nòmines ni compte d’usuari. No incorpora recordatoris natius, bloqueig biomètric ni SQLite.</p><p>Pots exportar el registre a Excel XLSX o CSV, imprimir l’informe en PDF i desar còpies JSON a Drive manualment. Per migrar les dades d’una altra versió, exporta i restaura una còpia JSON. La lectura automàtica de nòmines no està disponible.</p><button class="secondary full" data-action="goto" data-page="settings">Obrir configuració</button>`},
+{id:'trouble',icon:'help',title:'Què faig si alguna cosa no quadra?',keywords:'problema error falta tarifa no desa desat imports diferents dades desaparegut',body:()=>`<ul><li><b>Import incorrecte:</b> comprova la data, el tipus de dia i la tarifa vigent. Revisa si és una tarifa d'exemple.</li><li><b>Hores en un altre mes:</b> comprova el tancament i el període de nòmina.</li><li><b>Import cobrat amb guió:</b> falta algun dels set camps. Si no hi ha pagament, confirma-ho i introdueix zero.</li><li><b>No es desen dades:</b> si la capçalera indica Sense desat, exporta una còpia immediatament i comprova l’espai disponible i prova de restaurar una còpia vàlida.</li><li><b>Registres desapareguts:</b> comprova si estàs en una adreça web, un navegador o un dispositiu diferent. Restaura una còpia si en tens.</li></ul>`}
+];
+const normalizeHelp=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+function help(){const m=month,[a,b]=bounds(m,db.cutoff);return `<div class="card guide-hero"><div class="eyebrow">Centre d'ajuda · V4.0 RC3 · HTML</div><h2>Com et podem ajudar?</h2><p>Tot el que necessites per registrar les hores, entendre els imports i revisar la nòmina.</p><button class="secondary full" data-action="help-topic" data-topic="start">${icon('check',19)} Guia de primers passos</button></div><h3 class="help-section-label">El teu flux de treball</h3><div class="guide-steps">${[['1','Configura els preus','Tarifes reals, festius i tancament','settings'],['2','Registra cada jornada','Hores, nits i projecte','register'],['3','Revisa la nòmina','Compara els imports cobrats','payroll'],['4','Guarda una còpia','Protegeix les dades abans de canviar de mòbil','backup']].map(([n,t,d,k])=>`<button class="guide-step" data-action="help-topic" data-topic="${k}"><span class="step-no">${n}</span><span class="flex"><b>${t}</b><small>${d}</small></span>${icon('chevron',18)}</button>`).join('')}</div><div class="callout-soft"><b>Període seleccionat: ${monthName(m)}</b><br>${fmtDate(a)} – ${fmtDate(b)}<br><button class="link" data-action="help-topic" data-topic="period">Entendre el tancament ›</button></div><h3 class="help-section-label">Busca una resposta</h3><div class="help-search">${icon('search',18)}<input id="help-search" type="search" placeholder="Ex.: minuts, festius, còpia..." aria-label="Cercar a l'ajuda" value="${esc(helpQuery)}"></div><div id="help-count" class="help-filter-count" aria-live="polite"></div><div id="help-topics">${topicData.map(t=>`<details class="help-topic" id="help-${t.id}" data-topic="${t.id}" ${helpFocus===t.id?'open':''}><summary>${icon(t.icon,19)}<span>${t.title}</span></summary><div class="help-content">${t.body()}</div></details>`).join('')}</div><div id="help-empty" class="card empty" hidden>No s'han trobat resultats. Prova amb una altra paraula, com ara «nòmina» o «tarifes».</div><h3 class="help-section-label" id="help-demo-title">Practica sense desar dades</h3><div class="card help-demo"><h3>Calculadora de temps i complements</h3><p class="muted">Simulació amb preus ficticis. Canvia els valors per entendre el càlcul; no afecta les dades reals.</p><div class="form-grid">${field('demo-h','Hores completes',1,'type="number" min="0" max="24" step="1" inputmode="numeric"')}${field('demo-m','Minuts',30,'type="number" min="0" max="59" step="1" inputmode="numeric"')}${field('demo-rate','Preu per hora (€)',18,'type="number" min="0" step="0.01" inputmode="decimal"')}${field('demo-night','Import nit (€)',0,'type="number" min="0" step="0.01" inputmode="decimal"')}</div><div class="help-demo-result" id="demo-result" aria-live="polite"></div></div><div class="footer-version">Hores · V4.0 RC3 · HTML · Ajuda integrada · Dades locals</div>`}
+function filterHelp(){const q=normalizeHelp(helpQuery),terms=q.split(/\s+/).filter(Boolean);let n=0;for(const t of topicData){const el=document.getElementById('help-'+t.id),hay=normalizeHelp(t.title+' '+t.keywords+' '+el.textContent);const match=terms.every(w=>hay.includes(w));el.hidden=!match;if(match)n++}document.getElementById('help-count').textContent=q?`${n} ${n===1?'resultat':'resultats'}`:`${n} temes d'ajuda`;document.getElementById('help-empty').hidden=n!==0}
+function updateDemo(){const ids=['demo-h','demo-m','demo-rate','demo-night'];const els=ids.map(x=>document.getElementById(x));if(els.some(e=>!e))return;const target=document.getElementById('demo-result'),[h,m,r,n]=els.map(e=>Number(e.value));if(els.some(e=>e.value===''||!e.checkValidity())||h+m/60>24){target.textContent='Introdueix valors vàlids (màxim 24 hores i minuts entre 0 i 59).';return}const hours=round(h+m/60);target.innerHTML=`<small>Hores decimals que s'introdueixen al registre</small><b>${num(hours)} h</b><small>${money(hours*r)} hores + ${money(n)} nit</small><b>${money(round(round(hours*r)+n))}</b>`}
+function openHelp(id){if(!canLeave()||!closeModal())return;page='help';helpFocus=id||'';helpQuery='';render();window.scrollTo({top:0,behavior:'instant'});if(id)requestAnimationFrame(()=>document.getElementById('help-'+id)?.scrollIntoView({block:'start'}))}
+function canLeave(){if(payDirty||configDirty){if(!confirm('Hi ha canvis sense desar. Vols sortir i descartar-los?'))return false;payDirty=false;configDirty=false}return true}
+
+let historyQuery = '';
+let historyLimit = 40;
+function registerViews() {
+  const views = [['calendar','Calendari'], ['list','Llista de dies'], ['history','Historial']];
+  return '<div class="seg" role="group" aria-label="Vista del registre">' + views.map(([value, name]) =>
+    `<button data-action="register-view" data-view="${value}" class="${registerView === value ? 'active' : ''}" aria-pressed="${registerView === value}">${name}</button>`
+  ).join('') + '</div>';
+}
+function historyView() {
+  return `${heading('Historial de jornades','Consulta els registres de tots els mesos i anys.')}
+    ${registerViews()}<div class="card"><div class="field"><label for="history-search">Client o màquina</label>
+    <input id="history-search" type="search" placeholder="Nom del client o de la màquina" value="${esc(historyQuery)}"></div>
+    <div id="history-summary" role="status" class="native-tag"></div><div id="history-results"></div></div>`;
+}
+function searchKey(value) {
+  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('ca').trim();
+}
+function updateHistory() {
+  const terms = searchKey(historyQuery).split(/\s+/).filter(Boolean);
+  const results = Object.entries(db.entries).filter(([,e]) => {
+    const text = searchKey(e.client + ' ' + e.machine);
+    return terms.every(term => text.includes(term));
+  }).sort(([a],[b]) => b.localeCompare(a));
+  const hours = results.reduce((sum,[,e]) => sum + e.hours, 0);
+  const nightsCount = results.filter(([,e]) => e.night).length;
+  document.getElementById('history-summary').textContent =
+    `${results.length} ${results.length === 1 ? 'jornada' : 'jornades'} · ${num(round(hours))} h extres · ${nightsCount} ${nightsCount === 1 ? 'nit' : 'nits'}`;
+  const list = document.getElementById('history-results');
+  list.innerHTML = results.slice(0, historyLimit).map(([date,e]) => `<button class="daybutton history-result" data-action="edit" data-date="${date}">
+    <span class="flex"><b>${fmtDate(date)}</b><span class="history-project">${esc([e.client,e.machine].filter(Boolean).join(' · ') || 'Sense client ni màquina')}</span></span>
+    <span class="right">${num(e.hours)} h${e.night ? ' · 1 nit' : ''}</span>${icon('chevron',15)}</button>`).join('')
+    || empty(terms.length ? 'Cap jornada coincideix amb la cerca.' : 'Encara no hi ha jornades desades.');
+  if (results.length > historyLimit) {
+    list.insertAdjacentHTML('beforeend', `<button class="secondary full" data-action="history-more">Mostra més jornades (${results.length - historyLimit})</button>`);
+  }
+}
+
+const backupKey = 'hores.backup.receipt.v4';
+let pendingDownload = null;
+let writingBackup = false;
+let backupMessage = '';
+let backupViewRequest = 0;
+let currentBackupIndex;
+const pluralCount = (n, one, many) => n + ' ' + (n === 1 ? one : many);
+async function backupDigest(value) {
+  const bytes = new TextEncoder().encode(JSON.stringify(value));
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+  return btoa(String.fromCharCode(...digest));
+}
+async function backupFingerprints(data) {
+  async function index(records, fields) {
+    const entries = Object.entries(records);
+    const output = {};
+    for (let i=0; i<entries.length; i+=128) {
+      const batch = await Promise.all(entries.slice(i,i+128).map(async ([key,row]) => [key, await backupDigest(fields(row))]));
+      Object.assign(output,Object.fromEntries(batch));
+    }
+    return output;
+  }
+  const byDate = (a,b) => a.date.localeCompare(b.date);
+  const [entries, payrolls, settings] = await Promise.all([
+    index(data.entries, e => [e.type,e.hours,e.night,e.client,e.machine,e.country,e.notes]),
+    index(data.payrolls, p => [p.status,p.paid]),
+    backupDigest([data.cutoff,data.tolerance,
+      [...data.rates].sort(byDate).map(r => [r.date,r.values,r.note || '']),
+      [...data.holidays].sort(byDate).map(h => [h.date,h.name,h.scope || '']),data.salary??SalaryV4.empty()])
+  ]);
+  return {entries, payrolls, settings};
+}
+function readBackupReceipt() {
+  const raw = localStorage.getItem(backupKey);
+  if (raw === null) return null;
+  const r = JSON.parse(raw);
+  if (!r || !Number.isFinite(Date.parse(r.at)) || !r.entries || !r.payrolls || typeof r.settings !== 'string')
+    throw Error('Historial de còpies il·legible');
+  return r;
+}
+function differences(current, previous) {
+  const keys = Object.keys(current);
+  return [keys.filter(k => !(k in previous)).length,
+    keys.filter(k => k in previous && current[k] !== previous[k]).length,
+    Object.keys(previous).filter(k => !(k in current)).length];
+}
+function backupPanel() {
+  return `<div class="section-title"><h3>Còpia de seguretat</h3></div><div class="card">
+    <div id="backup-status" role="status"></div>
+    <div id="backup-pending" class="notice" hidden><p>Comprova que el fitxer JSON s’ha desat abans de marcar la còpia com a feta.</p>
+    <div class="actions"><button type="button" class="primary" data-action="backup-confirm">He desat el fitxer</button>
+    <button type="button" class="ghost" data-action="backup-cancel">Cancel·la</button></div></div>
+    <p class="muted" id="backup-message" role="status"></p>
+    <div class="actions"><button class="secondary" data-action="backup">${icon('download',19)} Exportar còpia</button>
+    <button class="secondary" data-action="restore">Restaurar còpia</button></div>
+    <input id="restore-file" type="file" accept="application/json,.json" hidden></div>`;
+}
+async function updateBackupPanel() {
+  const panel = document.getElementById('backup-status');
+  const prompt = document.getElementById('home-backup');
+  if (!panel && !prompt) return;
+  const token = ++backupViewRequest;
+  if (panel) {
+    document.getElementById('backup-pending').hidden = !pendingDownload;
+    document.getElementById('backup-message').textContent = backupMessage;
+    document.querySelector('[data-action="backup"]').disabled = writingBackup || !!pendingDownload;
+  }
+  if (loadBlocked) {
+    if (panel) panel.textContent = 'No s’han pogut llegir les dades del dispositiu. Revisa-les abans de fer una còpia.';
+    if (prompt) prompt.hidden = true;
+    return;
+  }
+  try {
+    const receipt = readBackupReceipt();
+    currentBackupIndex ??= backupFingerprints(db);
+    const current = await currentBackupIndex;
+    const baseline = receipt || await backupFingerprints(SEED);
+    if (token !== backupViewRequest || !(panel || prompt).isConnected) return;
+    const [added,modified,deleted] = differences(current.entries,baseline.entries);
+    const changes = [];
+    if (added) changes.push(pluralCount(added,receipt ? 'jornada nova' : 'jornada per incloure',receipt ? 'jornades noves' : 'jornades per incloure'));
+    if (modified) changes.push(pluralCount(modified,'jornada modificada','jornades modificades'));
+    if (deleted) changes.push(pluralCount(deleted,'jornada eliminada','jornades eliminades'));
+    const payrollChanges = differences(current.payrolls,baseline.payrolls).reduce((a,b)=>a+b,0);
+    if (payrollChanges) changes.push(pluralCount(payrollChanges,'comprovació de nòmina','comprovacions de nòmina'));
+    if (current.settings !== baseline.settings) changes.push('Configuració, tarifes, festius o nòmines completes');
+    if (prompt) {
+      prompt.hidden = !changes.length;
+      return;
+    }
+    const stamp = receipt ? 'Última còpia exportada · '+new Intl.DateTimeFormat('ca-ES',{dateStyle:'medium',timeStyle:'short'}).format(new Date(receipt.at))
+      : 'Cap exportació registrada en aquest dispositiu';
+    const title = changes.length ? 'Convé fer una còpia' : receipt ? 'Còpia al dia' : 'Encara no hi ha canvis per copiar';
+    panel.innerHTML = `<b>${title}</b><p class="muted">${esc(stamp)}</p>` +
+      (changes.length ? '<ul>'+changes.map(text=>'<li>'+esc(text)+'</li>').join('')+'</ul>' : '');
+  } catch {
+    currentBackupIndex = null;
+    if (token === backupViewRequest && panel?.isConnected) panel.textContent = 'Seguiment de còpies no disponible. Pots exportar les dades igualment.';
+  }
+}
+async function recordExport(file) {
+  try {
+    const summary = await backupFingerprints(JSON.parse(file.json));
+    let previous;
+    try { previous = readBackupReceipt(); } catch { previous = null; }
+    if (!previous || previous.at <= file.at) localStorage.setItem(backupKey, JSON.stringify({at:file.at,...summary}));
+    backupMessage = 'Còpia desada.';
+  } catch { backupMessage = 'Còpia desada. El dispositiu no ha pogut recordar aquesta exportació.'; }
+}
+async function exportBackup() {
+  if (writingBackup || pendingDownload) return;
+  const filename = `Hores_V4_copia_${today()}.json`;
+  const file = {at:new Date().toISOString(),json:JSON.stringify(db,null,2)};
+  writingBackup = true;
+  backupMessage = '';
+  updateBackupPanel();
+  try {
+    let handle;
+    if (!isAndroid && typeof window.showSaveFilePicker === 'function') {
+      try {
+        handle = await window.showSaveFilePicker({suggestedName:filename,types:[{description:'Còpia d’Hores',accept:{'application/json':['.json']}}]});
+      } catch (e) { if (e.name !== 'SecurityError') throw e; }
+    }
+    if (handle) {
+      const writer = await handle.createWritable();
+      await writer.write(file.json);
+      await writer.close();
+      await recordExport(file);
+    } else {
+      download(filename,file.json,'application/json');
+      pendingDownload = file;
+    }
+  } catch (e) {
+    backupMessage = e.name === 'AbortError' ? 'Exportació cancel·lada.' : 'No s’ha pogut desar la còpia. Torna-ho a provar.';
+  } finally { writingBackup = false; updateBackupPanel(); }
+}
+async function finishDownload(saved) {
+  if (!pendingDownload || writingBackup) return;
+  const file = pendingDownload;
+  pendingDownload = null;
+  writingBackup = true;
+  try {
+    if (saved) await recordExport(file);
+    else backupMessage = 'La descàrrega no s’ha registrat com a còpia.';
+  } finally { writingBackup = false; updateBackupPanel(); }
+}
+window.addEventListener('storage', e => { if (e.key === backupKey) updateBackupPanel(); });
+
+function render(){document.getElementById('app').innerHTML=({home,register,payroll,salary:SalaryUI.pageView,stats:()=>stats()+SalaryUI.statsCard(),settings,help}[page]||home)();document.getElementById('nav').innerHTML=[['home','home','Inici'],['register','calendar','Hores'],['salary','receipt','Nòmina'],['stats','chart','Històric'],['settings','settings','Més']].map(([p,i,l])=>`<button data-action="goto" data-page="${p}" class="${page===p||(p==='salary'&&page==='payroll')||(p==='settings'&&page==='help')?'active':''}" ${page===p||(p==='salary'&&page==='payroll')||(p==='settings'&&page==='help')?'aria-current="page"':''}><span class="nav-icon">${icon(i)}</span>${l}</button>`).join('');if(page==='register' && registerView==='history'){
+  const search=document.getElementById('history-search');
+  search.addEventListener('input',()=>{historyQuery=search.value;historyLimit=40;updateHistory()});
+  updateHistory();
+}
+if(page==='settings' || page==='home') updateBackupPanel();
+if(page==='help'){const hs=document.getElementById('help-search');hs.addEventListener('input',()=>{helpQuery=hs.value;filterHelp()});filterHelp();['demo-h','demo-m','demo-rate','demo-night'].forEach(id=>document.getElementById(id).addEventListener('input',updateDemo));updateDemo()}const mf=document.getElementById('month');if(mf)mf.addEventListener('change',()=>{if(validMonth(mf.value)&&mf.checkValidity()){if(!canLeave()){mf.value=month;return}month=mf.value;statsYear=Number(month.slice(0,4));render()}});const sy=document.getElementById('stats-year');if(sy)sy.addEventListener('change',()=>{if(sy.checkValidity()&&Number.isInteger(Number(sy.value))){statsYear=Number(sy.value);render()}});const pay=document.getElementById('pay-form');if(pay){pay.addEventListener('input',()=>{payDirty=true;const v=readPayment();const c=v.filter(x=>x!==null).length;document.getElementById('pay-preview').textContent=`${c}/7 imports introduïts. ${c===7?'Total: '+money(round(v.reduce((a,b)=>a+b,0))):'Pendent de completar.'}`});pay.addEventListener('submit',e=>{e.preventDefault();db.payrolls[month]={status:document.getElementById('pay-status').value,paid:readPayment()};payDirty=false;persist();render();toast(storeError?'Comprovació en memòria; exporta una còpia.':'Comprovació desada')})}const cfg=document.getElementById('config-form');if(cfg)cfg.addEventListener('input',()=>configDirty=true);if(cfg)cfg.addEventListener('submit',e=>{e.preventDefault();const cut=Number(document.getElementById('cutoff').value);if(cut!==db.cutoff&&!confirm('Canviar el tancament reassignarà totes les dates als períodes i pot afectar nòmines ja revisades. Continuar?'))return;db.cutoff=cut;db.tolerance=Number(document.getElementById('tolerance').value);configDirty=false;persist();render();toast(storeError?'Configuració en memòria; exporta una còpia.':'Configuració desada')});const restore=document.getElementById('restore-file');if(restore)restore.addEventListener('change',async()=>{try{const f=restore.files[0];if(!f)return;const data=validate(JSON.parse(await f.text()));if(!confirm('La còpia substituirà totes les dades actuals. Continuar?'))return;db=data;loadBlocked=false;month=payrollMonth(today(),db.cutoff);statsYear=Number(month.slice(0,4));persist();render();toast(storeError?'Còpia carregada en memòria; no s’ha pogut desar.':'Còpia restaurada')}catch(e){toast('No s’ha pogut restaurar: '+e.message)}restore.value=''})}
+function readPayment(){return labels.map((_,i)=>{const val=document.getElementById('paid'+i).value;return val===''?null:Number(val)})}function goto(p){if(!canLeave())return;if(p==='help'){helpFocus='';helpQuery=''}page=p;if(p==='stats')statsYear=Number(month.slice(0,4));render();window.scrollTo({top:0,behavior:'instant'})}function modal(title,sub,content){modalDirty=false;document.getElementById('overlay').innerHTML=`<div class="modal-back" id="modal-back"><section class="modal" role="dialog" aria-modal="true" aria-label="${esc(title)}"><div class="row spread" style="margin-bottom:8px"><div><div class="eyebrow">Control de nòmina</div><h2 style="font-size:22px">${esc(title)}</h2></div><div class="modal-tools">${zoomControl()}<button class="close" data-action="close" aria-label="Tancar">×</button></div></div><p class="muted" style="margin-top:0">${esc(sub)}</p>${content}</section></div>`;document.body.style.overflow='hidden'}function closeModal(force=false){if(modalDirty&&!force&&!confirm('Hi ha canvis sense desar. Vols descartar-los?'))return false;modalDirty=false;document.getElementById('overlay').innerHTML='';document.body.style.overflow='';return true}
+function field(id,label,value='',attrs=''){return `<div class="field"><label for="${id}">${label}</label><input id="${id}" value="${esc(value)}" ${attrs}></div>`}function opts(vals,sel){return vals.map(([v,l])=>`<option value="${esc(v)}" ${v===sel?'selected':''}>${esc(l)}</option>`).join('')}
+function editEntry(date,allowDate=false){const e=db.entries[date]||{hours:0,night:'',type:'',client:'',machine:'',country:'',notes:''};modal('Registre diari',`Imputació automàtica del dia ${db.cutoff+1} al ${db.cutoff}.`,`<form id="entry-form"><div class="card"><div class="form-grid">${field('entry-date','Data',date,`type="date" required min="1900-01-01" max="9998-12-31" ${allowDate?'':'readonly'}`)}<div class="field"><label for="entry-type">Tipus de dia</label><select id="entry-type">${opts([['','Automàtic'],...types.map(t=>[t,t])],e.type)}</select></div><div class="field span"><div id="entry-auto" class="notice" style="margin:0"></div></div>${field('entry-hours','Hores extres',e.hours||'',`type="number" min="0" max="24" step="0.01" inputmode="decimal" placeholder="0,00"`)}<div class="field"><label for="entry-night">Pernoctació</label><select id="entry-night">${opts([['','Cap'],...nights.map(n=>[n,n])],e.night)}</select></div></div><div class="duration-text" id="entry-duration"></div><div class="quick-hours"><button type="button" data-action="add-hours" data-minutes="15">+15 min</button><button type="button" data-action="add-hours" data-minutes="30">+30 min</button><button type="button" data-action="add-hours" data-minutes="60">+1 h</button><button type="button" data-action="clear-hours">Posar 0</button></div><div class="muted">Utilitza els botons per sumar temps. Una nit per dia.</div><details class="entry-section"><summary style="font-size:12px;margin-top:12px;color:var(--teal)">Necessites ajuda amb les hores?</summary><div class="muted">Escriu les hores en decimal o utilitza els botons de minuts. 15 min = 0,25 h; 30 min = 0,50 h; 45 min = 0,75 h. El tipus de dia i la nòmina es calculen automàticament. Pots canviar el tipus si cal.</div></details></div><div class="card"><details class="entry-section" ${e.client||e.machine||e.country||e.notes?'open':''}><summary>Projecte i desplaçament <span class="muted">· opcional</span></summary><button class="secondary full small-action" style="margin-bottom:12px" type="button" data-action="copy-project">Recuperar dades del projecte anterior</button>${field('entry-client','Client',e.client,'placeholder="Nom del client" maxlength="120"')}${field('entry-machine','Màquina / projecte',e.machine,'placeholder="Referència de màquina" maxlength="120"')}${field('entry-country','País',e.country,'placeholder="País del desplaçament" maxlength="120"')}<div class="field"><label for="entry-notes">Observacions</label><textarea id="entry-notes" placeholder="Motiu de les hores extres..." maxlength="1000">${esc(e.notes)}</textarea></div></details></div><div id="entry-preview" class="entry-preview"></div><div class="actions"><button class="primary ux-main" type="submit">${icon('check',19)} Desar registre</button>${db.entries[date]?`<button type="button" class="danger" data-action="delete-entry" data-date="${date}">Eliminar</button>`:''}</div></form>`);const form=document.getElementById('entry-form');const read=()=>({type:document.getElementById('entry-type').value,hours:Number(document.getElementById('entry-hours').value)||0,night:document.getElementById('entry-night').value,client:document.getElementById('entry-client').value.trim(),machine:document.getElementById('entry-machine').value.trim(),country:document.getElementById('entry-country').value.trim(),notes:document.getElementById('entry-notes').value.trim()});const update=()=>{const d=document.getElementById('entry-date').value;if(!validDate(d))return;const v=read(),mins=Math.round(v.hours*60);document.getElementById('entry-duration').textContent=`Durada: ${Math.floor(mins/60)} h ${mins%60} min (aprox.)`;const c=calc(d,v);document.getElementById('entry-auto').textContent=`${c.type} · Nòmina de ${monthName(payrollMonth(d,db.cutoff))}`;document.getElementById('entry-preview').innerHTML=`<div class="row spread"><div><div class="muted">Import previst del dia</div><div class="amount">${money(c.total)}</div></div><div style="text-align:right;font-size:12px;color:#4a736d">${money(c.rate)} / h<br>Hores: ${money(c.a)}<br>Nit: ${money(c.b)}</div></div>${c.total===null?'<div class="note">No hi ha cap tarifa vigent per a aquesta data.</div>':c.example?'<div class="muted">Tarifa d’exemple</div>':''}`};form.addEventListener('input',ev=>{if(ev.target.id!=='entry-date')modalDirty=true;update()});form.addEventListener('change',ev=>{if(ev.target.id==='entry-date'){const d=ev.target.value;if(validDate(d)&&d!==date){if(modalDirty&&!confirm('Canviar de data carregarà el registre del dia seleccionat i descartarà els canvis actuals. Continuar?')){ev.target.value=date;update();return}editEntry(d,true);return}}else modalDirty=true;update()});form.addEventListener('submit',ev=>{ev.preventDefault();const d=document.getElementById('entry-date').value;const value=read();if(!validDate(d)||value.hours<0||value.hours>24)return;db.entries[d]=value;month=payrollMonth(d,db.cutoff);statsYear=Number(month.slice(0,4));persist();closeModal(true);render();toast(storeError?'Registre en memòria. Exporta una còpia.':'Registre desat')});update()}
+function rateEditor(date){const old=date?db.rates.find(r=>r.date===date):null;const r=old||rateFor(today())||{values:Array(7).fill(0),note:''};modal(old?'Editar tarifa':'Nova tarifa','Les dates d’efecte preserven les tarifes antigues.',`<form id="rate-form"><div class="card">${field('rate-date','Vigent des de',old?.date||today(),'type="date" required min="1900-01-01" max="9998-12-31" '+(old?'readonly':''))}<div class="form-grid">${tariffLabels.map((l,i)=>field('r'+i,l,r.values[i],'type="number" min="0" step="0.01" inputmode="decimal" required')).join('')}</div>${field('rate-note','Notes',old?.note||'','placeholder="Conveni / nova tarifa" maxlength="250"')}</div><div class="note">Editar una tarifa existent recalcula els imports històrics afectats. Si només han canviat els preus a partir d'una data, afegeix-ne una de nova.</div><div class="actions"><button class="primary" type="submit">Desar tarifa</button>${old&&db.rates.length>1?`<button class="danger" type="button" data-action="delete-rate" data-date="${date}">Eliminar</button>`:''}</div></form>`);document.getElementById('rate-form').addEventListener('input',()=>modalDirty=true);document.getElementById('rate-form').addEventListener('submit',e=>{e.preventDefault();const d=document.getElementById('rate-date').value;if(!validDate(d))return;if(!old&&db.rates.some(x=>x.date===d)){toast('Ja hi ha una tarifa en aquesta data. Edita-la.');return}if(old&&!confirm('Modificar aquesta tarifa recalcularà l’històric afectat. Continuar?'))return;const value={date:d,values:tariffLabels.map((_,i)=>Number(document.getElementById('r'+i).value)),note:document.getElementById('rate-note').value.trim()};db.rates=db.rates.filter(x=>x.date!==d).concat(value);persist();closeModal(true);render();toast('Tarifa desada')})}
+function holidayEditor(date){const old=db.holidays.find(h=>h.date===date);modal(old?'Editar festiu':'Afegir festiu','Afecta els imports de les dates amb tipus de dia automàtic.',`<form id="holiday-form"><div class="card">${field('holiday-date','Data',old?.date||today(),`type="date" required ${old?'readonly':''}`)}${field('holiday-name','Nom del festiu',old?.name||'','required placeholder="Festa local" maxlength="120"')}${field('holiday-scope','Àmbit',old?.scope||'Local','maxlength="80"')}</div><div class="actions"><button class="primary" type="submit">Desar festiu</button>${old?`<button type="button" class="danger" data-action="delete-holiday" data-date="${date}">Eliminar</button>`:''}</div></form>`);document.getElementById('holiday-form').addEventListener('input',()=>modalDirty=true);document.getElementById('holiday-form').addEventListener('submit',e=>{e.preventDefault();const d=document.getElementById('holiday-date').value;if(!validDate(d))return;if(!old&&db.holidays.some(x=>x.date===d)){toast('Aquesta data ja és festiva.');return}db.holidays=db.holidays.filter(h=>h.date!==d).concat({date:d,name:document.getElementById('holiday-name').value.trim(),scope:document.getElementById('holiday-scope').value.trim()});persist();closeModal(true);render();toast('Festiu desat')})}
+function download(name,data,type){if(isAndroid){Native.exportText(name,data,type.split(';')[0]);return}const url=URL.createObjectURL(new Blob([data],{type}));const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}function csvCell(x){let v=String(x??'');if(typeof x==='string'&&/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'}function csvExport(year=false){let arr=year?Object.entries(db.entries).filter(([d])=>payrollMonth(d,db.cutoff).startsWith(String(statsYear))):entriesFor(month);arr.sort((a,b)=>a[0].localeCompare(b[0]));const header=['Data','Nòmina','Tipus de dia','Hores extres','Pernoctació','Client','Màquina / projecte','País','Observacions','Import hores (€)','Import nit (€)','Total (€)'];const rows=arr.map(([d,e])=>{const c=calc(d,e);return[d,payrollMonth(d,db.cutoff),c.type,String(c.h).replace('.',','),c.night,e.client,e.machine,e.country,e.notes,c.a===null?'':c.a.toFixed(2).replace('.',','),c.b===null?'':c.b.toFixed(2).replace('.',','),c.total===null?'':c.total.toFixed(2).replace('.',',')]});download(`Hores_${year?statsYear:month}.csv`,'\ufeff'+[header,...rows].map(r=>r.map(csvCell).join(';')).join('\r\n'),'text/csv;charset=utf-8');if(!isAndroid)toast('Registre exportat')}
+function xlsxExport(year=false){const arr=(year?Object.entries(db.entries).filter(([d])=>payrollMonth(d,db.cutoff).startsWith(String(statsYear))):entriesFor(month)).sort((a,b)=>a[0].localeCompare(b[0]));const rows=[['Data','Nòmina','Tipus de dia','Hores extres','Pernoctació','Client','Màquina / projecte','País','Observacions','Import hores (€)','Import nit (€)','Total (€)'],...arr.map(([d,e])=>{const c=calc(d,e);return[d,payrollMonth(d,db.cutoff),c.type,c.h,c.night,e.client,e.machine,e.country,e.notes,c.a,c.b,c.total]})];const ms=year?Array.from({length:12},(_,i)=>`${statsYear}-${pad(i+1)}`):[month];const totals=[['Nòmina','Concepte','Quantitat','Previst (€)','Cobrat (€)','Diferència (€)','Estat'],...ms.flatMap(m=>{const s=summary(m),p=payment(m,s);return labels.map((l,i)=>[m,l,s.qty[i],s.unknown?null:s.expected[i],p.paid[i],p.differences[i],p.state])})];const filename=`Hores_${year?statsYear:month}.xlsx`, sheets=[{name:'Registre',rows},{name:'Nòmines',rows:totals}];if(isAndroid)Native.exportExcel(filename,JSON.stringify(sheets));else {try{window.horesExportXlsx(filename,sheets);toast('Excel exportat')}catch(e){toast('No s’ha pogut exportar: '+e.message)}}}
+function androidRestore(raw){try{const data=validate(JSON.parse(raw));if(!confirm('La còpia substituirà totes les dades actuals. Continuar?'))return;const old=db;db=data;try{writeStorage(JSON.stringify(db));currentBackupIndex=null;backupMessage='';loadBlocked=false;storeError=false}catch(e){db=old;storeError=true;storageState();throw e}month=payrollMonth(today(),db.cutoff);statsYear=Number(month.slice(0,4));render();storageState();toast('Còpia restaurada')}catch(e){toast('No s’ha pogut restaurar: '+e.message)}}
+const SetupWizard=(function createSetupWizard() {
+ "use strict";
+ let draft=null,step=0;
+ const fixed=[["base","Salari base"],["agreement","Plus de conveni"],["improvement","Millora voluntària"],["extraPay","Prorrata de pagues extres"],["kind","Retribució en espècie"]];
+ const vars=[["productivity","Productivitat"],["sat","Complement SAT"],["diets","Dietes"],["other","Altres meritacions"]];
+ const names={0:"Comencem",1:"Període de nòmina",2:"Tarifes d'hores i nits",3:"Sou fix mensual",4:"IRPF i Seguretat Social",5:"Complements i SAT",6:"Revisió final"};
+ const descriptions={0:"Tria quines dades vols configurar.",1:"Indica a quina nòmina correspon cada registre.",2:"Introdueix només les tarifes que coneguis.",3:"Tingues a mà una nòmina d'un mes ordinari.",4:"Copia el percentatge de retenció i revisa la cotització.",5:"Relaciona el registre d'hores amb els conceptes de nòmina.",6:"Comprova el resum abans de desar. Encara no hem modificat cap dada."};
+ const stringify=v=>v==null?"":String(v);
+ const nattr='type="number" min="0" max="100000000" step="0.01" inputmode="decimal"';
+ const pattr='type="number" min="0" max="100" step="0.01" inputmode="decimal"';
+ const numField=(id,label,v,attrs=nattr)=>field(id,label,v,attrs);
+ const selectField=(id,label,options,value)=>`<div class="field"><label for="${id}">${esc(label)}</label><select id="${id}">${opts(options,value)}</select></div>`;
+ const checkField=(id,label,checked)=>`<label class="setup-checkbox"><input type="checkbox" id="${id}" ${checked?"checked":""}><span>${esc(label)}</span></label>`;
+ const note=(s)=>`<p class="setup-hint">${esc(s)}</p>`;
+ const metric=(label,value)=>`<div class="row spread line"><span>${esc(label)}</span><b>${esc(value)}</b></div>`;
+ const dom=id=>document.getElementById(id);
+ function read(id){const e=dom(id);return e?e.value:"";}
+ function readCheck(id){return !!dom(id)?.checked;}
+ function numeric(v,label,max=1e8,nullable=false){
+   if(v===""){if(nullable)return null;throw Error("Falta indicar "+label+". Escriu 0 si no correspon.");}
+   const x=Number(v);
+   if(!Number.isFinite(x)||x<0||x>max)throw Error("Valor no vàlid: "+label);
+   return round(x);
+ }
+ function sequence(){
+   const middle=draft.scope==="hours"?[1,2]:draft.scope==="salary"?[3,4,5]:[1,2,3,4,5];
+   return [0,...middle,6];
+ }
+ function init(scope){
+   const start=month;
+   const activeProfile=SalaryV4.profileFor(db.salary,start);
+   const p=activeProfile?.profile||SalaryV4.emptyProfile();
+   const rate=rateFor(today());
+   const raw={};
+   for(const k of [...fixed.map(x=>x[0]),"irpf","ssRate","ssCap","satRate","dietRate"])raw[k]=stringify(p[k]);
+   if(!activeProfile)for(const [k] of fixed)raw[k]="";
+   draft={scope:["all","hours","salary"].includes(scope)?scope:"all",cutoff:String(db.cutoff),tolerance:String(db.tolerance),
+     rateMode:"keep",rateDate:today(),rateNote:"",
+     rateValues:rate&&!String(rate.note).toLowerCase().includes("exemple")?rate.values.map(stringify):Array(7).fill(""),
+     sourceRateDate:rate?.date||null,sourceRateExample:!!rate?.note?.toLowerCase().includes("exemple"),
+     start,originalStart:activeProfile?.start||null,raw,kindTax:p.kindTax,kindSS:p.kindSS,mapExtra:p.mapExtra,mapNight:p.mapNight,rules:clone(p.rules)};
+   step=0;
+ }
+ function capture(){
+   if(!draft||!dom("setup-form"))return;
+   if(step===0)draft.scope=read("setup-scope");
+   if(step===1){draft.cutoff=read("setup-cutoff");draft.tolerance=read("setup-tolerance");}
+   if(step===2){draft.rateMode=read("setup-rate-mode");draft.rateDate=read("setup-rate-date");draft.rateNote=read("setup-rate-note");draft.rateValues=tariffLabels.map((_,i)=>read("setup-rate-"+i));}
+   if(step===3){draft.start=read("setup-start");for(const [k] of fixed)draft.raw[k]=read("setup-"+k);}
+   if(step===4){for(const k of ["irpf","ssRate","ssCap"])draft.raw[k]=read("setup-"+k);draft.kindTax=readCheck("setup-kindTax");draft.kindSS=readCheck("setup-kindSS");}
+   if(step===5){
+     for(const k of ["satRate","dietRate"])draft.raw[k]=read("setup-"+k);
+     for(const k of ["mapExtra","mapNight"])draft[k]=read("setup-"+k);
+     for(const [k] of vars)draft.rules[k]={tax:readCheck("setup-tax-"+k),ss:readCheck("setup-ss-"+k)};
+   }
+ }
+ function rateFieldsState(){
+   const group=dom("setup-rate-fields");
+   if(!group)return;
+   group.hidden=draft.rateMode!=="new";
+   for(const id of ["setup-rate-date","setup-rate-note",...tariffLabels.map((_,i)=>"setup-rate-"+i)]){
+     const el=dom(id);if(el)el.disabled=group.hidden;
+   }
+ }
+ function error(message){
+   const el=dom("setup-error");if(el){el.textContent=String(message);el.hidden=false;el.scrollIntoView?.({block:"nearest"});}
+ }
+ function checkStep(){
+   if(step===0&&!["all","hours","salary"].includes(draft.scope))throw Error("Selecciona un recorregut.");
+   if(step===1){
+     const n=numeric(draft.cutoff,"el dia de tancament",27);
+     if(!Number.isInteger(Number(draft.cutoff))||n<1)throw Error("El dia de tancament ha de ser un enter entre 1 i 27.");
+     numeric(draft.tolerance,"la tolerància");
+   }
+   if(step===2&&draft.rateMode==="new"){
+     if(!validDate(draft.rateDate))throw Error("Indica una data de vigència vàlida.");
+     draft.rateValues.forEach((v,i)=>numeric(v,tariffLabels[i]));
+   }
+   if(step===3){
+     if(!SalaryV4.monthOK(draft.start))throw Error("Indica un mes de vigència vàlid.");
+     fixed.forEach(([k,label])=>numeric(draft.raw[k],label));
+   }
+   if(step===4){
+     numeric(draft.raw.irpf,"IRPF",100,true);
+     numeric(draft.raw.ssRate,"cotització del treballador",100,true);
+     numeric(draft.raw.ssCap,"topall de cotització",1e8,true);
+   }
+   if(step===5){
+     numeric(draft.raw.satRate,"tarifa de SAT",1e8,true);
+     numeric(draft.raw.dietRate,"tarifa de dietes",1e8,true);
+   }
+ }
+ function profile(){
+   const p=SalaryV4.emptyProfile();
+   for(const [k,label] of fixed)p[k]=numeric(draft.raw[k],label);
+   for(const k of ["irpf","ssRate"])p[k]=numeric(draft.raw[k],k,100,true);
+   for(const k of ["ssCap","satRate","dietRate"])p[k]=numeric(draft.raw[k],k,1e8,true);
+   for(const k of ["kindTax","kindSS","mapExtra","mapNight"])p[k]=draft[k];
+   p.rules=clone(draft.rules);
+   return SalaryV4.normalizeProfile(p);
+ }
+ function candidate(){
+   const next=clone(db);
+   if(draft.scope!=="salary"){
+     const cut=numeric(draft.cutoff,"dia de tancament",27);
+     if(!Number.isInteger(Number(draft.cutoff))||cut<1)throw Error("Dia de tancament no vàlid.");
+     next.cutoff=cut;next.tolerance=numeric(draft.tolerance,"tolerància");
+     if(draft.rateMode==="new"){
+       if(!validDate(draft.rateDate))throw Error("Data de tarifa no vàlida.");
+       const values=draft.rateValues.map((v,i)=>numeric(v,tariffLabels[i]));
+       next.rates=next.rates.filter(r=>r.date!==draft.rateDate).concat({date:draft.rateDate,values,note:draft.rateNote.trim()||"Tarifes configurades amb la guia"});
+     }
+   }
+   if(draft.scope!=="hours"){
+     if(!SalaryV4.monthOK(draft.start))throw Error("Mes salarial no vàlid.");
+     next.salary.profiles[draft.start]=profile();
+   }
+   return validate(next);
+ }
+ function impacts(){
+   const messages=[];
+   if(draft.scope!=="salary"){
+     if(Number(draft.cutoff)!==db.cutoff)messages.push("Canviar el dia de tancament reassignarà els registres de tots els períodes.");
+     if(draft.rateMode==="new"){
+       if(db.rates.some(r=>r.date===draft.rateDate))messages.push("Se substituirà la tarifa existent del "+fmtDate(draft.rateDate)+".");
+       if(draft.rateDate<=today())messages.push("La nova tarifa pot recalcular imports de registres anteriors.");
+     }
+   }
+   if(draft.scope!=="hours"){
+     if(db.salary.profiles[draft.start])messages.push("Se substituiran les condicions salarials existents del "+monthName(draft.start)+".");
+     if(draft.start<=month&&Object.keys(db.salary.profiles).length)messages.push("Les noves condicions poden recalcular previsions històriques.");
+   }
+   return messages;
+ }
+ function content(){
+   const p=draft.raw;
+   if(step===0)return `<div class="setup-illustration">${icon("settings",28)}</div><h3>Què vols configurar?</h3>
+   ${selectField("setup-scope","Recorregut", [["all","Configuració completa"],["hours","Només hores i tarifes"],["salary","Només nòmina i salari"]],draft.scope)}
+   ${note("Et guiarem amb exemples i t'indicarem quines dades has de buscar. Els valors existents es conservaran si no els canvies. No es desa res fins al final.")}
+   <div class="notice"><b>Ja feies servir Hores?</b><p style="margin:5px 0">Si has canviat de fitxer HTML, restaura abans la teva còpia JSON des de Més. Així la guia partirà de les tarifes i les condicions que ja tenies.</p></div>`;
+   if(step===1)return `<h3>Quan tanca el període d'hores?</h3>
+   ${note("Si l'empresa compta les hores de l'11 del mes anterior al 10 del mes actual, el dia de tancament és 10. Les hores posteriors passen al mes de nòmina següent.")}
+   ${numField("setup-cutoff","Dia de tancament (1–27)",draft.cutoff,'type="number" min="1" max="27" step="1" inputmode="numeric"')}
+   <details class="ux-fold"><summary>Opció avançada: tolerància de comprovació</summary>${numField("setup-tolerance","Diferència acceptada (€)",draft.tolerance)}${note("Per exemple, 0,01 € permet una diferència d'un cèntim entre l'import previst i el real.")}</details>`;
+   if(step===2)return `<h3>Què cobres per cada hora o nit?</h3>
+   ${note("Busca les tarifes d'hores extraordinàries i pernoctacions a les teves condicions laborals. Una hora i una nit són conceptes diferents. No calculis la tarifa dividint una nòmina si no coneixes la quantitat real.")}
+   ${draft.sourceRateExample?'<div class="note">Les tarifes actuals són d’exemple. No es consideraran confirmades fins que introdueixis les teves tarifes.</div>':draft.sourceRateDate?`<p class="muted">Tarifa vigent des de ${fmtDate(draft.sourceRateDate)}.</p>`:""}
+   ${selectField("setup-rate-mode","Què vols fer?",[["keep","Conservar les tarifes actuals / configurar més tard"],["new","Introduir o modificar tarifes confirmades"]],draft.rateMode)}
+   <div id="setup-rate-fields">${field("setup-rate-date","Vigents des de",draft.rateDate,'type="date" min="1900-01-01" max="9998-12-31"')}
+   <h3>Hores extraordinàries</h3><div class="form-grid">${tariffLabels.slice(0,3).map((label,i)=>numField("setup-rate-"+i,label,draft.rateValues[i])).join("")}</div>
+   <h3>Pernoctacions</h3><div class="form-grid">${tariffLabels.slice(3).map((label,i)=>numField("setup-rate-"+(i+3),label,draft.rateValues[i+3])).join("")}</div>
+   ${field("setup-rate-note","Referència o notes (opcional)",draft.rateNote,'maxlength="250" placeholder="Conveni, acord..."')}${note("Escriu 0 només quan realment no hi ha retribució per al concepte. Si no coneixes les tarifes, pots conservar les actuals i tornar-hi més endavant.")}</div>`;
+   if(step===3)return `<h3>Copia els conceptes fixos de la nòmina</h3>
+   ${note("Busca l'apartat de meritacions o devengos. Introdueix imports bruts mensuals, no el líquid a percebre. Si un concepte no existeix, escriu 0. No afegeixis encara dietes ni productivitat variable.")}
+   ${field("setup-start","Mes de nòmina des del qual són vigents",draft.start,'type="month" min="1900-01" max="9998-12"')}
+   ${draft.originalStart?`<p class="muted">Hem carregat els valors vigents des de ${esc(monthName(draft.originalStart))}. Revisa'ls si canvies el mes d'efecte.</p>`:""}
+   <button type="button" class="secondary full" data-action="setup-copy-actual">Copiar conceptes d'una nòmina real desada</button>
+   <div class="setup-fields">${fixed.map(([k,label])=>numField("setup-"+k,label+" (€)",p[k])).join("")}</div>
+   ${note("Exemple fictici: salari base 1.500 €, plus conveni 200 € i prorrata 250 €. Cada import va al seu camp.")}`;
+   if(step===4)return `<h3>Què et descompta l'empresa?</h3>
+   ${note("A la nòmina, busca la línia IRPF i copia el percentatge, no l'import en euros. Exemple: si diu 15 %, escriu 15.")}
+   ${numField("setup-irpf","Retenció IRPF (%)",p.irpf,pattr)}
+   ${note("La cotització de Seguretat Social pot variar segons la base i els conceptes. Introdueix un percentatge estimat només si el coneixes. Si el deixes buit, podràs informar l'import exacte de cada mes a Nòmina.")}
+   ${numField("setup-ssRate","Cotització estimada del treballador (%)",p.ssRate,pattr)}
+   <details class="ux-fold"><summary>Opcions avançades de bases</summary>${numField("setup-ssCap","Topall mensual de cotització (€), si es coneix",p.ssCap)}${checkField("setup-kindTax","Incloure la retribució en espècie a la base IRPF",draft.kindTax)}${checkField("setup-kindSS","Incloure la retribució en espècie a la base de cotització",draft.kindSS)}${note("Conserva els valors existents fins que puguis confirmar el tractament dels conceptes.")}</details>
+   ${note("Pots deixar en blanc els percentatges que desconeguis. La guia es pot completar, però el net estimat quedarà pendent fins que disposis de les dades necessàries.")}`;
+   if(step===5){
+     const options=[["unassigned","No ho sé encara (pendent)"],["ignore","No sumar: ja inclòs o no correspon"],...vars.map(([k,l])=>[k,l])];
+     return `<h3>On apareixen les hores i les pernoctacions?</h3>${note("L'aplicació ja calcula hores extres i nits amb les tarifes. Indica en quin concepte de nòmina es paguen. No les comptis dues vegades. Si no ho saps, deixa l'opció pendent.")}
+     ${selectField("setup-mapExtra","Les hores extres es paguen com a...",options,draft.mapExtra)}
+     ${selectField("setup-mapNight","Les pernoctacions es paguen com a...",options,draft.mapNight)}
+     <details class="ux-fold" ${p.satRate||p.dietRate?"open":""}><summary>Tarifes addicionals de SAT i dietes</summary>${numField("setup-satRate","SAT addicional (€/dia)",p.satRate)}${numField("setup-dietRate","Dietes addicionals (€/dia)",p.dietRate)}${note("Només si són conceptes addicionals a les hores i pernoctacions. Els dies es poden indicar manualment cada mes. Si no coneixes la tarifa, deixa-la buida.")}</details>
+     <details class="ux-fold"><summary>Tractament fiscal dels complements</summary>${note("Els complements es consideren subjectes a IRPF i cotització per defecte en una configuració nova. Revisa cada cas segons les condicions confirmades. La guia no determina exempcions fiscals.")}${vars.map(([k,l])=>`<div class="line"><b>${esc(l)}</b>${checkField("setup-tax-"+k,"Subjecte a IRPF",draft.rules[k].tax)}${checkField("setup-ss-"+k,"Subjecte a cotització",draft.rules[k].ss)}</div>`).join("")}</details>`;
+   }
+   const next=candidate(),warnings=impacts();
+   const pay=draft.scope==="hours"?null:next.salary.profiles[draft.start];
+   return `<h3>Revisa les dades que es desaran</h3>${draft.scope!=="salary"?`<section class="setup-review"><h3>Hores i tarifes</h3>${metric("Dia de tancament",String(next.cutoff))}${metric("Tolerància",money(next.tolerance))}${metric("Tarifes",draft.rateMode==="keep"?"Es conserven":"Des de "+fmtDate(draft.rateDate))}${draft.rateMode==="new"?tariffLabels.map((l,i)=>metric(l,money(Number(draft.rateValues[i])))).join(""):""}</section>`:""}
+   ${pay?`<section class="setup-review"><h3>Condicions salarials</h3>${metric("Vigents des de",monthName(draft.start))}${fixed.map(([k,l])=>metric(l,money(pay[k]))).join("")}${metric("Sou fix brut mensual",money(round(fixed.reduce((s,[k])=>s+pay[k],0))))}${metric("IRPF",pay.irpf===null?"Pendent":num(pay.irpf)+" %")}${metric("Cotització estimada",pay.ssRate===null?"Pendent":num(pay.ssRate)+" %")}${metric("Hores extres",pay.mapExtra==="unassigned"?"Pendent":pay.mapExtra==="ignore"?"No sumar":vars.find(([k])=>k===pay.mapExtra)?.[1]||"")}${metric("Pernoctacions",pay.mapNight==="unassigned"?"Pendent":pay.mapNight==="ignore"?"No sumar":vars.find(([k])=>k===pay.mapNight)?.[1]||"")}${metric("SAT addicional",pay.satRate===null?"Pendent / manual":money(pay.satRate)+" / dia")}${metric("Dietes addicionals",pay.dietRate===null?"Pendent / manual":money(pay.dietRate)+" / dia")}</section>`:""}
+   ${warnings.length?`<div class="note"><b>Canvis que poden afectar l'històric</b>${warnings.map(x=>`<p>${esc(x)}</p>`).join("")}</div>${checkField("setup-confirm-impact","Entenc que es poden recalcular imports anteriors.",false)}`:""}
+   <p class="muted">No es modifiquen els registres d'hores ni els imports de nòmina real. Les dades salarials es desen al dispositiu. Conserva una còpia JSON.</p>`;
+ }
+ function show(){
+   const seq=sequence(),index=seq.indexOf(step),count=seq.length-1;
+   let body;
+   try{body=content()}catch(e){body=`<div class="note">${esc(e.message)}</div><p>Torna enrere per completar les dades.</p>`;}
+   modal("Guia de configuració",step===0?"Assistent pas a pas":`Pas ${index} de ${count} · ${names[step]}`,
+    `<div class="setup-progress" role="progressbar" aria-label="Progrés de la guia" aria-valuemin="0" aria-valuemax="${count}" aria-valuenow="${index}">${seq.slice(1).map((s,i)=>`<span class="${i<index?'done':''}"></span>`).join("")}</div>
+    <p class="muted">${esc(descriptions[step])}</p>
+    <form id="setup-form" novalidate><div class="setup-content">${body}</div><div id="setup-error" class="note" role="alert" hidden></div>
+    <div class="setup-nav"><button type="button" class="secondary" data-action="${step===0?"close":"setup-back"}">${step===0?"Cancel·lar":"‹ Enrere"}</button><button type="submit" class="primary">${step===6?"Desar configuració":step===0?"Començar":"Següent ›"}</button></div></form>`);
+   modalDirty=step!==0;
+   const f=dom("setup-form");
+   f.addEventListener("input",()=>{capture();modalDirty=true;if(step===2)rateFieldsState();});
+   f.addEventListener("change",()=>{capture();modalDirty=true;if(step===2)rateFieldsState();});
+   f.addEventListener("submit",e=>{e.preventDefault();advance();});
+   if(step===2)rateFieldsState();
+ }
+ function finish(){
+   if(loadBlocked)throw Error("No s'han pogut llegir les dades locals. Tanca la guia i restaura una còpia abans de modificar-les.");
+   if(impacts().length&&!readCheck("setup-confirm-impact"))throw Error("Confirma que entens l'efecte dels canvis sobre l'històric.");
+   const next=candidate();
+   try{writeStorage(JSON.stringify(next));}catch(e){throw Error("El navegador no ha pogut desar la configuració. Les dades originals no s'han modificat. Revisa el desament local.");}
+   db=next;storeError=false;currentBackupIndex=null;backupMessage="";
+   if(draft.scope!=="hours")month=draft.start;else month=payrollMonth(today(),db.cutoff);
+   statsYear=Number(month.slice(0,4));draft=null;step=0;modalDirty=false;
+   closeModal(true);page="settings";render();storageState();toast("Configuració guiada desada. Exporta una còpia JSON.");
+ }
+ function advance(){
+   try{
+     capture();checkStep();
+     if(step===6){finish();return;}
+     const seq=sequence();step=seq[seq.indexOf(step)+1];show();
+   }catch(e){error(e.message);}
+ }
+ function action(d){
+   if(d.action==="setup-open"){
+     if(!canLeave())return;init(d.scope||"all");show();return;
+   }
+   if(!draft||!dom("setup-form"))return;
+   if(d.action==="setup-back"){
+     capture();const seq=sequence(),i=seq.indexOf(step);if(i>0){step=seq[i-1];show();}
+   }
+   if(d.action==="setup-copy-actual"&&step===3){
+     capture();
+     const m=draft.start,a=db.salary.months[m]?.actual;
+     if(!a||!fixed.some(([k])=>a[k]!=null)){error("No hi ha conceptes fixos desats a la nòmina real d'aquest mes. Pots introduir-los manualment.");return;}
+     if(!confirm("Copiar els conceptes fixos disponibles de la nòmina real de "+monthName(m)+" als camps de la guia?"))return;
+     for(const [k] of fixed)if(a[k]!=null){draft.raw[k]=String(a[k]);dom("setup-"+k).value=draft.raw[k];}
+     modalDirty=true;
+   }
+ }
+ function card(){
+   return `<div class="card setup-start-card"><div class="row" style="align-items:flex-start"><span class="ux-taskicon">${icon("settings",24)}</span><div class="flex"><h3 style="margin:0 0 5px">Configura Hores pas a pas</h3><p class="muted" style="margin:0">T'ajudem a introduir les tarifes i les dades de la nòmina amb exemples senzills.</p></div></div><button class="primary full ux-main top-space" data-action="setup-open" data-scope="all">Iniciar guia de configuració ${icon("chevron",19)}</button><p class="muted" style="margin-bottom:0">Pots configurar només una part i revisar-ho tot abans de desar.</p></div>`;
+ }
+ return {action,card};
+})();
+window.horesNativeMessage=function(message,refresh){if(refresh&&page==='settings'&&!configDirty)render();toast(message)};window.horesBack=function(){if(document.getElementById('overlay').children.length){closeModal();return true}if(!canLeave())return true;if(page!=='home'){goto('home');return true}return false};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;const d=b.dataset;if(d.action.startsWith('setup-')){SetupWizard.action(d);return;}if(d.action.startsWith('salary-')){SalaryUI.action(d);return;}switch(d.action){case'install-web':window.horesInstall();break;case'register-view':registerView=d.view;render();break;
+case'history-more':historyLimit+=40;updateHistory();break;case'xlsx':xlsxExport(false);break;case'xlsx-year':xlsxExport(true);break;case'view-pdf':if(isAndroid)Native.viewPdf();break;case'reminder-on':if(isAndroid&&canLeave()){const t=document.getElementById('reminder-time').value;if(/^([01]\d|2[0-3]):[0-5]\d$/.test(t))Native.setReminder(t);else toast('Introdueix una hora vàlida.')}break;case'reminder-off':if(isAndroid&&canLeave())Native.disableReminder();break;case'lock-toggle':if(isAndroid&&canLeave())Native.setLock(d.enabled==='1');break;case'goto':goto(d.page);break;case'context':openHelp(page==='help'?'start':page==='salary'?'payroll':page);break;case'help-topic':openHelp(d.topic);break;case'demo-scroll':document.getElementById('help-demo-title')?.scrollIntoView({block:'start'});break;case'today-entry':if(canLeave())editEntry(today(),false);break;case'add-hours':case'clear-hours':{const el=document.getElementById('entry-hours');if(el){el.value=d.action==='clear-hours'?'0':String(round(Math.min(24,(Number(el.value)||0)+Number(d.minutes)/60)));el.dispatchEvent(new Event('input',{bubbles:true}))}break}case'copy-project':{const date=document.getElementById('entry-date')?.value;const last=Object.entries(db.entries).filter(([k,v])=>k<date&&(v.client||v.machine||v.country)).sort((a,b)=>b[0].localeCompare(a[0]))[0];if(!last){toast('No hi ha cap projecte anterior amb dades.');break}const [k,v]=last;const fields=['client','machine','country'];if(fields.some(f=>document.getElementById('entry-'+f).value)&&!confirm('Substituir client, màquina i país pels del projecte anterior?'))break;fields.forEach(f=>document.getElementById('entry-'+f).value=v[f]||'');document.getElementById('entry-client').dispatchEvent(new Event('input',{bubbles:true}));toast('Projecte recuperat del '+fmtDate(k));break}case'zero-empty':{const form=document.getElementById('pay-form');if(!form)break;const blanks=labels.map((_,i)=>document.getElementById('paid'+i)).filter(e=>e.value==='');if(!blanks.length){toast('No hi ha camps buits.');break}if(confirm('Confirma que no has cobrat cap import dels '+blanks.length+' conceptes buits. Posar-los a zero?')){blanks.forEach(e=>e.value='0');form.dispatchEvent(new Event('input',{bubbles:true}));toast('Camps buits a zero. Desa la comprovació.')}break}case'month':{if(!canLeave())break;const next=shiftMonth(month,Number(d.delta));if(next<'1900-01'||next>'9998-12')break;month=next;}statsYear=Number(month.slice(0,4));render();break;case'current':if(!canLeave())break;month=payrollMonth(today(),db.cutoff);render();break;case'openmonth':month=d.month;statsYear=Number(month.slice(0,4));goto('home');break;case'year':statsYear=Math.min(9998,Math.max(1900,statsYear+Number(d.delta)));render();break;case'filter':filter=d.filter;render();break;case'group':group=d.group;render();break;case'new':if(!canLeave())break;editEntry(payrollMonth(today(),db.cutoff)===month?today():bounds(month,db.cutoff)[0],true);break;case'edit':editEntry(d.date,false);break;case'close':closeModal();break;case'delete-entry':if(confirm('Eliminar aquest registre?')){delete db.entries[d.date];persist();closeModal(true);render();toast('Registre eliminat')}break;case'rate-new':if(canLeave())rateEditor();break;case'rate-edit':if(canLeave())rateEditor(d.date);break;case'delete-rate':if(db.rates.length>1&&confirm('Eliminar aquesta tarifa pot canviar imports històrics. Continuar?')){db.rates=db.rates.filter(r=>r.date!==d.date);persist();closeModal(true);render()}break;case'holiday-new':if(canLeave())holidayEditor();break;case'holiday-edit':if(canLeave())holidayEditor(d.date);break;case'delete-holiday':if(confirm('Eliminar aquest festiu?')){db.holidays=db.holidays.filter(h=>h.date!==d.date);persist();closeModal(true);render()}break;case'backup':if(page==='help')goto('settings');exportBackup();break;
+case'backup-confirm':finishDownload(true);break;
+case'backup-cancel':finishDownload(false);break;case'restore':if(canLeave()){if(isAndroid)Native.pickBackup();else document.getElementById('restore-file').click();}break;case'csv':csvExport(false);break;case'csv-year':csvExport(true);break;case'print':if(payDirty){toast('Desa la comprovació abans de generar l’informe.');break}if(isAndroid)Native.printReport(month);else window.print();break}});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});window.addEventListener('beforeunload',e=>{if(modalDirty||payDirty||configDirty){e.preventDefault();e.returnValue=''}});render();
+</script></body></html>
