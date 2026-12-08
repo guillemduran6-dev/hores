@@ -1,8 +1,8 @@
 {
-  "id": "./",
-  "name": "Hores · Control de nòmina",
-  "short_name": "Hores",
-  "description": "Registre personal d’hores extres i nòmines",
+  "id": "./?app=hores-v4",
+  "name": "Hores V4 · Control laboral i nòmina",
+  "short_name": "Hores V4",
+  "description": "Registre d'hores, previsió salarial i conciliació de nòmines",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
