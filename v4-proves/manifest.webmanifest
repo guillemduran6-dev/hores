@@ -1,0 +1,26 @@
+{
+  "id": "/hores/v4-proves/",
+  "name": "Hores Pro · Control laboral i nòmina",
+  "short_name": "Hores Pro",
+  "description": "Registre d'hores, SAT i previsió salarial",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#39247f",
+  "theme_color": "#39247f",
+  "lang": "ca",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
