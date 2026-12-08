@@ -4,7 +4,7 @@ function createSalaryEngine() {
   const fixedKeys = ["base","agreement","improvement","extraPay","kind"];
   const variableKeys = ["productivity","sat","diets","other"];
   const components = [...fixedKeys,...variableKeys];
-  const actualKeys = [...components,"gross","tax","ss","deductions","net"];
+  const actualKeys = [...components,"gross","taxBase","ssBase","tax","ss","deductions","net"];
   const money = n => Math.round((n + Number.EPSILON)*100)/100;
   const sum = a => money(a.reduce((s,n)=>s+n,0));
   const monthOK = m => typeof m==="string" && /^(?:19\d\d|[2-9]\d\d\d)-(0[1-9]|1[0-2])$/.test(m);
@@ -118,7 +118,7 @@ function createSalaryEngine() {
   }
   function compare(pred,actual) {
     const a=actualSummary(actual);
-    const rows=[...components,"gross","tax","ss","deductions","net"].map(k=>{
+    const rows=[...components,"gross","taxBase","ssBase","tax","ss","deductions","net"].map(k=>{
       const expected=pred.configured?(components.includes(k)?pred.values[k]:pred[k]):null;
       const actualValue=a[k];
       return {key:k,expected:expected??null,actual:actualValue,diff:pred.complete&&expected!=null&&actualValue!=null?money(actualValue-expected):null};
