@@ -1,5 +1,5 @@
 const PREFIX='hores-pro:'+self.registration.scope+':';
-const CACHE=PREFIX+'rc3-brand-1';
+const CACHE=PREFIX+'rc3-graphite-orange-2';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);await self.clients.claim();})()));
